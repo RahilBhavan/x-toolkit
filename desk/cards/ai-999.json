@@ -1,0 +1,60 @@
+{
+  "bank": "ai-999",
+  "style": "lane",
+  "claim": "multiple",
+  "headline": "Batch A processed twice as many jobs.",
+  "post": "A synthetic fixture for checking the lane card renderer.",
+  "source": "Synthetic fixture",
+  "rows": [
+    {
+      "label": "Batch A",
+      "short": "Batch A",
+      "value": 80,
+      "display": "80",
+      "highlight": true
+    },
+    {
+      "label": "Batch B",
+      "short": "Batch B",
+      "value": 40,
+      "display": "40"
+    }
+  ],
+  "derived": [
+    {
+      "show": "2×",
+      "expr": "80 / 40",
+      "digits": 0
+    },
+    {
+      "show": "5",
+      "unit": true
+    },
+    {
+      "show": "2.0",
+      "expr": "80 / 40",
+      "digits": 1
+    }
+  ],
+  "dubois2": {
+    "kind": "spiral",
+    "title": "*Batch A* processed|twice as many jobs.",
+    "hl": "pink",
+    "align": "left"
+  },
+  "isotype2": {
+    "kind": "towers",
+    "top": "",
+    "sub": [
+      "jobs",
+      ""
+    ],
+    "unit_value": 5,
+    "unit": "= 5"
+  },
+  "munich2": {
+    "kind": "bars",
+    "lead": "Batch A processed",
+    "post": "as many jobs as Batch B."
+  }
+}

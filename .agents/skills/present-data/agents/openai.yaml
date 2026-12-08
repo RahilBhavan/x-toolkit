@@ -1,0 +1,4 @@
+interface:
+  display_name: "Present Data"
+  short_description: "From message to figure to post, slide or memo: present data a reader gets and believes"
+  default_prompt: "Use $present-data to plan and review how to present these numbers."

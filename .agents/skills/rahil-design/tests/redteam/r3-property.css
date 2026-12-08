@@ -1,0 +1,3 @@
+/* rahil-design */
+@property --c { syntax: '<color>'; inherits: true; initial-value: red; }
+.a { color: var(--c); }

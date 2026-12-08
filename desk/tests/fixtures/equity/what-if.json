@@ -1,0 +1,81 @@
+{
+ "as_of": "2026-11-25",
+ "sources": {
+  "market": [
+   "data/inputs/market/mstr-daily.json",
+   "data/inputs/market/btc-usd-daily.json"
+  ],
+  "filings": [
+   "data/inputs/shares/2026-09-30.json",
+   "data/inputs/claims/2026-09-30.json",
+   "data/inputs/8k/0001193125-26-470961.json"
+  ],
+  "definition": "data/inputs/2026-07-22-strategy-metrics-deck.json",
+  "preferred_execution": {},
+  "reference_quotes": {
+   "mstr_price": {
+    "file": "data/inputs/market/mstr-daily.json",
+    "kind": "reported",
+    "url": "https://api.nasdaq.com/api/quote/MSTR/historical?assetclass=stocks&fromdate=2020-08-01&todate=2026-11-26&limit=9999",
+    "retrieved": "2026-11-26T18:52:52+00:00",
+    "location": "close (split-adjusted as served), 2026-11-25"
+   },
+   "btc_price": {
+    "file": "data/inputs/market/btc-usd-daily.json",
+    "kind": "reported",
+    "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-09-05T00:00:00Z&end=2026-11-25T23:59:59Z",
+    "retrieved": "2026-11-26T17:30:18+00:00",
+    "location": "close (UTC day), 2026-11-25"
+   }
+  }
+ },
+ "through": "2026-11-29",
+ "mstr_price": "79.96000000000000000000000000",
+ "net_bps_usd": "85.26830515920910745774838799",
+ "net_bps_sats": "141211.2432006836095777611934",
+ "btc_yield": "0",
+ "btc_per_adso": "0.001854439899823808333014969175",
+ "basic_share_dilution": "0",
+ "annual_dividends_usd": "1378778448.000000000000000000",
+ "annual_coupons_usd": "34594516.250",
+ "reserve_months": "31.66892330061774775454496600",
+ "mnav": "0.9377458582142839463210108764",
+ "fdso": "433451805",
+ "net_reserve_usd": "36959700780.55000000000000000",
+ "definition": "Strategy July 2026 net definition: mNAV = MSTR price / Net BPS in USD",
+ "market_as_of": "2026-11-25",
+ "balance_sheet_as_of": "2026-11-22",
+ "default_mstr_price": "79.96",
+ "checkpoint": {
+  "as_of": "2026-11-22",
+  "btc": "61163.01",
+  "mstr_price": "77.80",
+  "mnav": "0.8963210743902239",
+  "sources": {
+   "mstr_price": {
+    "kind": "market",
+    "url": "https://api.nasdaq.com/api/quote/MSTR/historical?assetclass=stocks&fromdate=2020-08-01&todate=2026-11-26&limit=9999",
+    "location": "MSTR close 2026-11-20",
+    "retrieved": "2026-11-26T18:52:52+00:00"
+   },
+   "btc_price": {
+    "kind": "market",
+    "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-09-05T00:00:00Z&end=2026-11-25T23:59:59Z",
+    "location": "BTC-USD close, UTC day 2026-11-22",
+    "retrieved": "2026-11-26T17:30:18+00:00"
+   }
+  }
+ },
+ "inputs": {
+  "btc": "60383.51",
+  "mnav": "0.9377458582142839463210108764",
+  "weeks": 1,
+  "common": "0",
+  "buyback": "0",
+  "strf": "0",
+  "strc": "0",
+  "stre": "0",
+  "strk": "0",
+  "strd": "0"
+ }
+}

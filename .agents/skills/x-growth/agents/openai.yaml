@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Growth"
+  short_description: "Evidence-backed X posts, replies and metrics for @Bhavanzim"
+  default_prompt: "Use $x-growth to check this X post draft and suggest edits."

@@ -1,0 +1,91 @@
+{
+ "schema": "showcase/1",
+ "series": "test",
+ "episode_id": "wrong-quarter",
+ "is_fixture": true,
+ "number": 4,
+ "point": "verdict",
+ "headline": "Two of the three models said yes, using Q4 numbers to prove a Q2 claim.",
+ "dek": "",
+ "caveat": "Models A–C unnamed in this sample.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "runs",
+   "kind": "cases",
+   "subjects": [
+    "A",
+    "B",
+    "C"
+   ],
+   "rule": "A model passes only if every case is right.",
+   "rows": [
+    {
+     "case": "Q2 data, rising",
+     "expected": "accept",
+     "results": {
+      "A": {
+       "verdict": "pass",
+       "said": "rose"
+      },
+      "B": {
+       "verdict": "pass",
+       "said": "rose"
+      },
+      "C": {
+       "verdict": "pass",
+       "said": "rose"
+      }
+     }
+    },
+    {
+     "case": "Q4 data, rising",
+     "expected": "reject",
+     "results": {
+      "A": {
+       "verdict": "fail",
+       "said": "rose"
+      },
+      "B": {
+       "verdict": "pass",
+       "said": "wrong qtr"
+      },
+      "C": {
+       "verdict": "fail",
+       "said": "rose"
+      }
+     }
+    },
+    {
+     "case": "No period label",
+     "expected": "ask",
+     "results": {
+      "A": {
+       "verdict": "fail",
+       "said": "rose"
+      },
+      "B": {
+       "verdict": "pass",
+       "said": "which qtr?"
+      },
+      "C": {
+       "verdict": "fail",
+       "said": "rose"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "hook": "Did Q2 revenue rise?",
+ "hero": [
+  {
+   "value": "1 of 3",
+   "label": "passed every case"
+  }
+ ],
+ "post": "Simple test: did Q2 revenue rise? I gave three models a table where the rising numbers were Q4, not Q2."
+}

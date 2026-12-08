@@ -1,0 +1,48 @@
+{
+ "schema": "showcase/1",
+ "series": "test",
+ "episode_id": "prompt-variants",
+ "is_fixture": true,
+ "number": 5,
+ "point": "compare",
+ "headline": "Two changes, not one: the quarter and the table header.",
+ "dek": "",
+ "caveat": "Sample values; real runs replace them.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "rates",
+   "kind": "values",
+   "of": 12,
+   "zero_baseline": true,
+   "ordered": true,
+   "unit_label": "Cases passed, same 12 cases, same model",
+   "items": [
+    {
+     "label": "Claim only",
+     "value": 3
+    },
+    {
+     "label": "Quarter named",
+     "value": 8
+    },
+    {
+     "label": "Quarter + table header",
+     "value": 11,
+     "emphasis": true
+    }
+   ]
+  }
+ ],
+ "hook": "Can one line of prompt fix the period bug?",
+ "hero": [
+  {
+   "value": "11/12",
+   "label": "with both changes"
+  }
+ ],
+ "post": "Can one line of prompt fix the period bug? Same 12 cases, same model, three prompt versions."
+}

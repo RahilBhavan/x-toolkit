@@ -1,0 +1,231 @@
+{
+ "schema": "showcase/1",
+ "series": "paper",
+ "episode_id": "carryover-decay",
+ "is_fixture": true,
+ "number": 7,
+ "point": "sequence",
+ "headline": "5 days after it stopped, 92% of the effect was gone. Not all of it.",
+ "dek": "",
+ "caveat": "Teaching model, not a paper replication.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "sim",
+   "kind": "series",
+   "x_label": "day",
+   "y_label": "Outcome, arbitrary units",
+   "zero_baseline": false,
+   "decimals": 1,
+   "lines": [
+    {
+     "name": "Treated",
+     "points": [
+      [
+       0,
+       10.0
+      ],
+      [
+       1,
+       13.0
+      ],
+      [
+       2,
+       15.0
+      ],
+      [
+       3,
+       16.2
+      ],
+      [
+       4,
+       16.92
+      ],
+      [
+       5,
+       17.35
+      ],
+      [
+       6,
+       17.61
+      ],
+      [
+       7,
+       17.77
+      ],
+      [
+       8,
+       17.86
+      ],
+      [
+       9,
+       17.92
+      ],
+      [
+       10,
+       17.95
+      ],
+      [
+       11,
+       14.97
+      ],
+      [
+       12,
+       12.98
+      ],
+      [
+       13,
+       11.79
+      ],
+      [
+       14,
+       11.07
+      ],
+      [
+       15,
+       10.64
+      ],
+      [
+       16,
+       10.39
+      ],
+      [
+       17,
+       10.23
+      ],
+      [
+       18,
+       10.14
+      ],
+      [
+       19,
+       10.08
+      ],
+      [
+       20,
+       10.05
+      ]
+     ],
+     "emphasis": true,
+     "label_at": 5
+    },
+    {
+     "name": "Control",
+     "points": [
+      [
+       0,
+       10.0
+      ],
+      [
+       1,
+       10.0
+      ],
+      [
+       2,
+       10.0
+      ],
+      [
+       3,
+       10.0
+      ],
+      [
+       4,
+       10.0
+      ],
+      [
+       5,
+       10.0
+      ],
+      [
+       6,
+       10.0
+      ],
+      [
+       7,
+       10.0
+      ],
+      [
+       8,
+       10.0
+      ],
+      [
+       9,
+       10.0
+      ],
+      [
+       10,
+       10.0
+      ],
+      [
+       11,
+       10.0
+      ],
+      [
+       12,
+       10.0
+      ],
+      [
+       13,
+       10.0
+      ],
+      [
+       14,
+       10.0
+      ],
+      [
+       15,
+       10.0
+      ],
+      [
+       16,
+       10.0
+      ],
+      [
+       17,
+       10.0
+      ],
+      [
+       18,
+       10.0
+      ],
+      [
+       19,
+       10.0
+      ],
+      [
+       20,
+       10.0
+      ]
+     ],
+     "label_at": 3
+    }
+   ],
+   "marks": [
+    {
+     "line": "Treated",
+     "x": 15,
+     "label": "day 15",
+     "label_on_card": false
+    }
+   ],
+   "annotations": [
+    {
+     "x": 10,
+     "label": "stopped"
+    }
+   ]
+  }
+ ],
+ "hook": "Does an effect stop when the treatment does?",
+ "hero": [
+  {
+   "value": "+0.64",
+   "label": "still above control on day 15",
+   "from": "10.64 - 10.0"
+  }
+ ],
+ "post": "Most experiment write-ups compare treated vs control on the same day. They miss what happens after treatment stops. I built a small model to see how long an effect lingers."
+}

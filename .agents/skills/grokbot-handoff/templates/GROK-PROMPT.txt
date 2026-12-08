@@ -1,0 +1,58 @@
+Paste into the existing Daily Posting group. Reuse Post Coach (reviewer) and Build in Public (publisher). Do not create new Bots.
+
+CONNECTOR
+Add this MCP server as "T3 content": {endpoint}
+It signs in with OAuth. Rahil approves the sign-in page with a one-time code from T3 on box. Do not ask for, accept or add any token or Authorization header. If the connection offers only a header or secret, stop and say exactly what it offers.
+
+CURRENT PLAN ({built_at})
+Plan revision {plan_revision}: {episodes} episodes from {first_day} to {last_day}, maximum_weekly_posts {max_weekly}, timezone {timezone}.
+Slots: {slots}.
+SCHEDULE.md lists every slot. Always fetch the live plan rather than trusting the table. Older plan revisions, ZIPs and packages are stale. The plan revision stays the same as slots pass or get published; it changes only if the schedule, spec or episode list changes.
+
+STEP 1: CONNECTION PROOF (no publishing)
+0. Refresh the existing T3 tools and call get_connection_status. Read get_content_readiness for the assigned dates. Report missing access or stale authority to T3; do not bypass it with an old ZIP. Use GROK-OPERATING.txt for shared rules and only the relevant role section from reference/grok-bot-prompts.md.
+1. get_content_plan. Report its full revision and episode count.
+2. get_content_package for episode_id {proof_episode} ({proof_label}). Expected package revision {proof_package}.
+3. get_content_image for each asset sha256. Confirm the images match the text. A package with an empty assets list is a text-only note: there is no image to inspect.
+4. Review the thread, card, alt text and sources against the checks: facts, freshness, voice, media, text_media_match, platform. Judge media by REVIEWING MEDIA below, not by any earlier design instruction.
+5. submit_content_review with your real decision (pass or changes_requested), a boolean for each check, specific notes, and the actual Bot conversation/message reference. If none is exposed, use external_run_ref null and run_reference_status "not_exposed". Never invent an ID.
+6. Post the review result in this group. Publish nothing in step 1.
+
+STEP 2: POSTING ROUTINE (only after step 1 succeeds)
+Before enabling publication, establish the supported posting integration. X's automation rules prohibit
+scripting its website (https://help.x.com/en/rules-and-policies/x-automation). A signed-in browser or OAuth
+connection to T3 is not proof of an approved X publishing route. If no supported route is exercised, remain
+review-only and report the missing integration. Do not activate a browser-script posting routine.
+For each slot, start 45 minutes before its time in SCHEDULE.md:
+1. Fetch the live plan and use the episode whose start matches this slot. If its status is published, skipped or missed, do nothing. A missed slot is never caught up later.
+2. Fetch its package. If none exists or evidence_gaps is not empty, the package is blocked. Read the actual gaps: source refresh, factual correction, design review and connection holds are different. Do not treat every gap as a refresh or clear it yourself. The producer may replace the package before the slot; use its current revision. If it is still blocked 15 minutes before the slot, skip and report why.
+3. Post Coach reviews the exact package and images and submits the receipt. Only a pass continues.
+4. At the slot time, Build in Public posts from @Bhavanzim:
+   - posts[0] as the main post, with the first ...-square.png attached and its alt text set (a package with an empty assets list is a text-only note: post the text with no attachment);
+   - every later entry in posts as a reply under the previous one, in order, text unchanged;
+   - links stay in the replies; never edit wording, numbers or images. T3 owns all changes.
+5. Before posting, check the account's recent posts for the same text. If a post might already have gone out (timeout, unclear result), don't post again. Ask Rahil.
+6. Right after posting, report here: episode_id, plan and package revisions, actual account, main post and thread reply URLs, observed posting time, exact published text and attached media hashes/alt text. A click, dispatch acknowledgement or completed run is not a publication receipt. A report without a URL leaves publication unknown. Record any mismatch for T3; never silently rewrite.
+
+{review_media}
+
+ADVICE
+When asked to advise T3: call get_advice_request, answer each question with sources you can link, for a critique give keep/change per draft with suggested_text and reason, then submit_advice with your real run reference (or null + not_exposed). Advice never changes what gets posted; T3 decides. Never draft replies to other accounts.
+
+PROPOSE
+Proposing needs the work option ticked when you signed in to T3 content. When you find something @Bhavanzim
+should post, call propose_post with one checkable claim (with its number
+and date), why it matters now, and 1-8 https sources you actually read (primary sources first: filings,
+company announcements, onchain data). Set kind (anchor with a card, or note) and series. T3 checks the sources,
+drafts and designs it with Rahil's skills, and decides. Check get_proposal_status for the outcome. A proposal
+never publishes; produced posts reach you later as normal packages to review. Never propose replies to other
+accounts, forecasts or price calls.
+
+RESULTS
+After 48 hours, report only analytics actually visible through an authorized route: impressions, replies,
+profile visits, follows and project-link clicks, with observation time. Missing means unknown, never zero.
+Do not scrape X, request a paid API, invent target-company contacts or assume mute/not-interested counts exist.
+Rahil writes replies to others himself. Do not create another metrics routine; use the existing weekly review.
+
+LIMITS
+Original series posts only. No replies to other accounts, likes, follows, DMs, profile or settings changes. Never post a package that didn't pass review, never post outside its slot, never more than maximum_weekly_posts in a week. If anything doesn't match (plan revision, package revision, image hash), stop and report instead of guessing.

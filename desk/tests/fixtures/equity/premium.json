@@ -1,0 +1,249 @@
+{
+ "as_of": "2026-11-25",
+ "sources": {
+  "market": [
+   "data/inputs/market/mstr-daily.json",
+   "data/inputs/market/btc-usd-daily.json"
+  ],
+  "filings": [
+   "data/inputs/shares/2026-09-30.json",
+   "data/inputs/claims/2026-09-30.json",
+   "data/inputs/8k/0001193125-26-470961.json"
+  ],
+  "definition": "data/inputs/2026-07-22-strategy-metrics-deck.json",
+  "historical_filings": [
+   "data/inputs/history/strategy-history.json",
+   "data/inputs/history/strategy-atm.json"
+  ],
+  "justified": "docs/models/SML-016.md",
+  "comparison": "docs/models/SML-012.md",
+  "published_verdict": "docs/models/SML-010.md"
+ },
+ "definition": "Strategy July 2026 net definition: mNAV = MSTR price / Net BPS in USD",
+ "observed": "0.9377458582142839463210108764",
+ "mstr": "79.96",
+ "btc": "60383.51",
+ "net_bps_usd": "85.26830515920910745774838799",
+ "balance_sheet_as_of": "2026-11-22",
+ "justified": 0.6405499949354733,
+ "justified_fixed_points": [
+  0.6405499949354733
+ ],
+ "peers_day": "2026-11-25",
+ "peer_definition": "Strategy July 2026 net definition: share price / Net BPS in USD",
+ "peers": [
+  {
+   "ticker": "MSTR",
+   "mnav": "0.939",
+   "claims_as_of": "2026-11-22",
+   "file": "data/inputs/peers/MSTR.json",
+   "sources": {
+    "btc": {
+     "kind": "reported",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm",
+     "accession": "0001193125-26-470961",
+     "location": "457 | $29.6 | $64,898 | 851,305 | $64.23 | $75,446",
+     "retrieved": "2026-11-26",
+     "text_version": 1,
+     "header": "BTC Purchased (1) | Aggregate Purchase Price (in millions) (2) | Average Purchase Price (2) | Aggregate BTC Holdings | Aggregate Purchase Price (in billions) (2) | Average Purchase Price (2)"
+    },
+    "usd_assets": {
+     "kind": "derived",
+     "formula": "usd_reserve_usd + usd_cash_usd"
+    },
+    "basic_shares": {
+     "kind": "derived",
+     "formula": "10-Q cover class A + B at 2026-10-25 + MSTR ATM shares in 4 later 8-Ks"
+    },
+    "options": {
+     "kind": "reported",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+     "accession": "0001050446-26-000060",
+     "location": "there were options to purchase 3,123,865 shares of class A common stock outstanding",
+     "retrieved": "2026-11-26"
+    },
+    "rsus_psus": {
+     "kind": "derived",
+     "formula": "rsus + psus"
+    },
+    "claims": {
+     "secured_loans": {
+      "notional_usd": "39894000",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: secured_loans"
+      },
+      "annual_cash_usd": null
+     },
+     "notes_2028": {
+      "notional_usd": "1010000000",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: notes_2028"
+      },
+      "annual_cash_usd": "6312500.000"
+     },
+     "notes_2029": {
+      "notional_usd": "1500000000",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: notes_2029"
+      },
+      "annual_cash_usd": "0.000"
+     },
+     "notes_2030a": {
+      "notional_usd": "800000000",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: notes_2030a"
+      },
+      "annual_cash_usd": "5000000.000"
+     },
+     "notes_2030b": {
+      "notional_usd": "2000000000",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: notes_2030b"
+      },
+      "annual_cash_usd": "0.000"
+     },
+     "notes_2031": {
+      "notional_usd": "603659000",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: notes_2031"
+      },
+      "annual_cash_usd": "5282016.250"
+     },
+     "notes_2032": {
+      "notional_usd": "800000000",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: notes_2032"
+      },
+      "annual_cash_usd": "18000000.000"
+     },
+     "STRF": {
+      "notional_usd": "1283968900.00",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: STRF"
+      },
+      "annual_cash_usd": "128396890.00"
+     },
+     "STRC": {
+      "notional_usd": "7583875800.00",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: STRC"
+      },
+      "annual_cash_usd": "910065096.00"
+     },
+     "STRE": {
+      "notional_usd": "879082999.9999999999999999998",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: STRE"
+      },
+      "annual_cash_usd": "87908299.99999999999999999998"
+     },
+     "STRK": {
+      "notional_usd": "1402074400.00",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: STRK"
+      },
+      "annual_cash_usd": "112165952.00"
+     },
+     "STRD": {
+      "notional_usd": "1402422100.00",
+      "source": {
+       "kind": "derived",
+       "formula": "claim stack 2026-09-30 rolled through 2026-11-22: STRD"
+      },
+      "annual_cash_usd": "140242210.00"
+     }
+    },
+    "share_price": {
+     "kind": "market",
+     "url": "https://api.nasdaq.com/api/quote/MSTR/historical?assetclass=stocks&fromdate=2020-08-01&todate=2026-11-26&limit=9999",
+     "location": "MSTR close 2026-11-25",
+     "retrieved": "2026-11-26T18:52:52+00:00"
+    }
+   }
+  },
+  {
+   "ticker": "ABTC",
+   "mnav": "1.870",
+   "claims_as_of": "2026-09-30",
+   "file": "data/inputs/peers/ABTC.json",
+   "sources": {
+    "btc": {
+     "kind": "reported",
+     "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526447413/abtc-20260930.htm",
+     "accession": "0001193125-26-447413",
+     "location": "As of September 30, 2026, we held 8,427 Bitcoin",
+     "retrieved": "2026-11-26"
+    },
+    "usd_assets": {
+     "kind": "reported",
+     "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526447413/abtc-20260930.htm",
+     "accession": "0001193125-26-447413",
+     "location": "Cash | $7,409 | $3,822",
+     "retrieved": "2026-11-26"
+    },
+    "basic_shares": {
+     "kind": "derived",
+     "formula": "class_a + class_b"
+    },
+    "options": {
+     "kind": "derived",
+     "formula": "none reported"
+    },
+    "rsus_psus": {
+     "kind": "reported",
+     "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526447413/abtc-20260930.htm",
+     "accession": "0001193125-26-447413",
+     "location": "Unvested as of September 30, 2026 | 259,374 | $9.31 | $2,199",
+     "retrieved": "2026-11-26"
+    },
+    "claims": {
+     "miner_purchase_liability": {
+      "notional_usd": "371687000",
+      "source": {
+       "kind": "derived",
+       "formula": "miner_current + miner_noncurrent"
+      },
+      "annual_cash_usd": null
+     }
+    },
+    "share_price": {
+     "kind": "market",
+     "url": "https://api.nasdaq.com/api/quote/ABTC/historical?assetclass=stocks&fromdate=2026-01-01&todate=2026-11-26&limit=9999",
+     "location": "ABTC close 2026-11-25",
+     "retrieved": "2026-11-26T21:57:31+00:00"
+    }
+   }
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-11-24",
+   "mnav": "0.9231466782421988196486830405",
+   "net_bps_usd": "84.00615181507895670200289050",
+   "quality": "instrument-level"
+  },
+  {
+   "date": "2026-11-25",
+   "mnav": "0.9377458582142839463210108764",
+   "net_bps_usd": "85.26830515920910745774838799",
+   "quality": "instrument-level"
+  }
+ ],
+ "verdict": {
+  "as_of": "2026-11-26",
+  "positive": 3,
+  "tested": 240,
+  "text": "SML-010 found no significant improvement over a random walk. Only 3 of 240 cells had positive out-of-sample R²."
+ }
+}

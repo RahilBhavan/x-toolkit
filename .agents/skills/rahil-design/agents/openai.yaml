@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rahil Design"
+  short_description: "Consistent learning posts, pages and media for Rahil"
+  default_prompt: "Use $rahil-design to turn my notes into a clear learning post and a matching visual."

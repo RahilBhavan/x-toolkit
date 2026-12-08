@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Post Production"
+  short_description: "Evidence, copy and exact visual review for X drafts"
+  default_prompt: "Use $x-post-production to prepare or improve this X post under its account's identity and evidence rules."

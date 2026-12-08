@@ -1,0 +1,29 @@
+{
+ "schema": "showcase/1",
+ "series": "fde",
+ "episode_id": "two-phrases",
+ "is_fixture": true,
+ "number": 7,
+ "point": "quote",
+ "headline": "The filing says $9.1m. The tool held it over two words: as restated.",
+ "dek": "",
+ "caveat": "Fixture text written for this sample.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "passage",
+   "kind": "excerpt",
+   "source": "Sample 10-K, Item 7, page 41",
+   "text": "Operating income for fiscal 2024, as restated, was $9.1 million, compared with $8.7 million as originally reported.",
+   "highlights": [
+    "as restated"
+   ],
+   "note": "Restated periods are held, never overwritten."
+  }
+ ],
+ "hook": "Why it held a correct number:",
+ "post": "My tool found the right operating income in the filing and still refused to write it. Two words in the same sentence are why."
+}

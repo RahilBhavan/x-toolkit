@@ -1,0 +1,66 @@
+{
+ "as_of": "2026-11-25",
+ "sources": {
+  "market": [
+   "data/inputs/market/mstr-daily.json",
+   "data/inputs/market/btc-usd-daily.json"
+  ],
+  "filings": [
+   "data/inputs/shares/2026-09-30.json",
+   "data/inputs/claims/2026-09-30.json",
+   "data/inputs/8k/0001193125-26-470961.json"
+  ],
+  "definition": "data/inputs/2026-07-22-strategy-metrics-deck.json",
+  "historical_filings": [
+   "data/inputs/history/strategy-history.json",
+   "data/inputs/history/strategy-atm.json"
+  ]
+ },
+ "definition": "Strategy July 2026 net definition: mNAV = MSTR price / Net BPS in USD",
+ "first": "2020-08-03",
+ "last": "2026-11-25",
+ "frequency": "weekly",
+ "dates": [
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25"
+ ],
+ "rows": [
+  {
+   "start": "2026-11-06",
+   "end": "2026-11-13",
+   "total": "-0.1441693760624587097180246186",
+   "btc_price": "-0.1381151133342322560488396874",
+   "mnav": "-0.007135745418132775251424587640",
+   "balance_sheet": "0.001081482689906321582239656388",
+   "switches": "0",
+   "entered_itm": [],
+   "left_itm": [],
+   "quality": "instrument-level"
+  },
+  {
+   "start": "2026-11-13",
+   "end": "2026-11-20",
+   "total": "-0.3609588141759415947260505358",
+   "btc_price": "-0.2049681549552268187395632879",
+   "mnav": "-0.1579840612043636680956800681",
+   "balance_sheet": "0.001993401983648892109192820974",
+   "switches": "0",
+   "entered_itm": [],
+   "left_itm": [],
+   "quality": "instrument-level"
+  },
+  {
+   "start": "2026-11-20",
+   "end": "2026-11-25",
+   "total": "0.02738507844785339610255496835",
+   "btc_price": "0.03694465206131999146024254433",
+   "mnav": "-0.009573446377038690390722742127",
+   "balance_sheet": "0.00001387276357209503303516626237",
+   "switches": "0",
+   "entered_itm": [],
+   "left_itm": [],
+   "quality": "instrument-level"
+  }
+ ]
+}

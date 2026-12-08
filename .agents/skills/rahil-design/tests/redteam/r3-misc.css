@@ -1,0 +1,7 @@
+/* rahil-design */
+.o { background: #FFB5B5; opacity: 50%; }
+.d { filter: drop-shadow(0 0 0 red) brightness(.6); }
+.s { font-size: max(6px, 1px); }
+.t { font-size: clamp(4px, 1vw, 6px); }
+.u { --small: 7px; font-size: var(--small); }
+.z { transform: scale(.4); zoom: .5; }

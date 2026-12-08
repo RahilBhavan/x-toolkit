@@ -1,0 +1,132 @@
+{
+ "schema": "showcase/1",
+ "series": "play",
+ "episode_id": "price-breakeven-stat",
+ "is_fixture": true,
+ "number": 5,
+ "point": "single",
+ "headline": "Break-even: $1,000 ÷ $12 = 83.3, so 84 must stay.",
+ "dek": "",
+ "caveat": "Revenue only; costs not modeled.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "answer",
+   "kind": "stat",
+   "items": [
+    {
+     "value": "16 of 100",
+     "label": "customers can leave before the rise costs you.",
+     "fraction": [
+      16,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "curve",
+   "kind": "series",
+   "x_label": "customers kept",
+   "y_label": "Revenue",
+   "unit_prefix": "$",
+   "zero_baseline": false,
+   "lines": [
+    {
+     "name": "$12",
+     "points": [
+      [
+       60,
+       720
+      ],
+      [
+       62,
+       744
+      ],
+      [
+       64,
+       768
+      ],
+      [
+       66,
+       792
+      ],
+      [
+       68,
+       816
+      ],
+      [
+       70,
+       840
+      ],
+      [
+       72,
+       864
+      ],
+      [
+       74,
+       888
+      ],
+      [
+       76,
+       912
+      ],
+      [
+       78,
+       936
+      ],
+      [
+       80,
+       960
+      ],
+      [
+       82,
+       984
+      ],
+      [
+       84,
+       1008
+      ],
+      [
+       86,
+       1032
+      ],
+      [
+       88,
+       1056
+      ],
+      [
+       90,
+       1080
+      ],
+      [
+       92,
+       1104
+      ],
+      [
+       94,
+       1128
+      ],
+      [
+       96,
+       1152
+      ],
+      [
+       98,
+       1176
+      ],
+      [
+       100,
+       1200
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hook": "How many customers can a 20% price rise cost you?",
+ "post": "Pricing math most founders skip: how many customers can a 20% price rise cost before you earn less?"
+}

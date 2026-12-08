@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Run the X post guard on additions, changes and removals in the index."""
+import subprocess
+import sys
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+changed = subprocess.check_output([
+    'git', '-C', str(root), 'diff', '--cached', '--name-only', '--no-renames',
+    '--diff-filter=ACMRD', '-z',
+])
+paths = [path for path in changed.decode().split('\0') if path]
+raise SystemExit(subprocess.call([
+    sys.executable, str(root / 'scripts/hooks/x_post_guard.py'), '--staged', *paths,
+]))

@@ -1,0 +1,342 @@
+{
+  "design_owner": "client:Strategy",
+  "profiles": {
+    "concentration": {
+      "spec": {
+        "headline": [
+          "{head_1}",
+          "{head_2}"
+        ],
+        "measure": "Share of gross BTC purchases",
+        "part_label": "{largest_label}",
+        "rest_label": "Other {rest}",
+        "notes": [
+          "Sales excluded · {period_note}"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "{top_post} {reporting_noun} accounted for {share_post} of Strategy's BTC purchases {scope_in}.\n\nThat is {part_btc} of {whole_btc} BTC. Gross purchases only; sales are not subtracted and {period_note_body}."
+        ],
+        "source_reply": "Top-{count_lower} {end_noun}: {top_dates}. Summed 8-K purchases: {part_btc} / {whole_btc} BTC = about {share_1}%. Gross purchases; sales excluded. Not net holdings growth. {period_note}.",
+        "alt": "{segment_sentence} {selection_sentence} {long_window}. Gross purchases, sales excluded; {period_note_lower}. Source: SEC 8-Ks."
+      }
+    },
+    "timing": {
+      "spec": {
+        "headline": [
+          "Preferred ATM proceeds:",
+          "~{share_0}% in {highlight_short}."
+        ],
+        "measure": "Net of commissions",
+        "part_label": "{highlight} period ends",
+        "rest_label": "Other",
+        "notes": [
+          "By 8-K period end, not trade date",
+          "Money raised, not BTC bought"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks",
+        "total_label": "{approx_b}${total_b}B total",
+        "period_labels": "@period_labels",
+        "zero_label": "None"
+      },
+      "post": {
+        "copy": [
+          "About {share_0}% of Strategy's preferred ATM proceeds {scope_in} fall in periods ending {highlight}.\n\nThese 8-K amounts are net of sales commissions. ATM means at-the-market share sales; this is capital raised, not bitcoin purchases."
+        ],
+        "source_reply": "8-K sums, net of sales commissions: ${total_m}M total; ${part_m}M (about {share_1}%) in {highlight} period-end buckets.{includes_sentence} 10-Q amounts also deduct expenses. Period ends, not trade dates; not BTC purchases.{extension}",
+        "alt": "Preferred at-the-market proceeds, net of sales commissions as reported in weekly 8-Ks, grouped by reporting-period end month through {long_end}. {monthly_alt}. {highlight} account for ${part_m}M of ${total_m}M, about {share_1}%; {mix_alt}. Some sales may be unsettled. This groups period ends, not trade dates, and shows money raised, not how it was spent. The 10-Q also deducts expenses, a different netting basis. Source: SEC 8-Ks."
+      }
+    },
+    "ratio": {
+      "spec": {
+        "headline": [
+          "{ratio_head_1}",
+          "{ratio_head_2}"
+        ],
+        "notes": [
+          "Debt and preferred not deducted",
+          "{later_note}Not a return"
+        ],
+        "source_line": "{card_window} · {filing_form}",
+        "numerator_label": "Gross BTC holdings",
+        "denominator_label": "Assumed-diluted shares",
+        "reference_label": "Bars start at 1×",
+        "result_label": "BTC per share: about {growth_slot}%"
+      },
+      "post": {
+        "copy": [
+          "Strategy held about {holdings_growth}% more bitcoin in {end_month_year} than in {start_month_year}. Bitcoin per share {bps_move}.\n\n{dilution_sentence} This gross company metric does not deduct debt or preferred claims and is not a shareholder return."
+        ],
+        "source_reply": "BPS = BTC held ÷ assumed-diluted shares. {short_window}: {bps_start}→{bps_end} sats. Debt and preferred not deducted; not a return.{later_reply}",
+        "alt": "Two growth bars start from a shared, marked 1-times starting line for {long_start} to {long_end}. BTC holdings grew about {holdings_factor} times and assumed-diluted shares about {shares_factor} times. Reported BTC per share {bps_change}, from {bps_start} to {bps_end} sats; dividing the rounded growth factors gives about {shown_growth}%. It comes from dividing, not subtracting percentages or bar lengths. Debt and preferred claims are not deducted; not shareholder return.{later_alt} Source: {quarter_label}."
+      }
+    },
+    "cash-use": {
+      "spec": {
+        "headline": [
+          "USD Cash funded",
+          "{security} repurchases."
+        ],
+        "source_line": "{card_window} · 8-Ks; {legal_short}",
+        "opening_label": "Opening USD Cash: ${opening_slot}M",
+        "use_label": "USD Cash used",
+        "closing_label": "USD Cash remaining",
+        "reserve_label": "USD Reserve: {reserve_prefix}${value_slot}B{reserve_suffix}",
+        "qualification": "Repurchases are discretionary"
+      },
+      "post": {
+        "copy": [
+          "Strategy used ${used_m}M of USD Cash for {security} repurchases {period_phrase}.\n\nUSD Cash moved from ${opening_m}M to ${closing_m}M. The separate USD Reserve {reserve_clause}. Repurchases are discretionary."
+        ],
+        "source_reply": "{cash_short}: USD Cash ${opening_m}M − ${used_m}M {security} repurchases = ${closing_m}M. The {filed_short} 8-K explicitly names that use. Separate USD Reserve: {reserve_reply}. Repurchases are discretionary; see the {legal_long}.",
+        "alt": "Starting USD Cash of ${opening_m}M on {long_start} is split into ${used_m}M explicitly used for {security} repurchases and ${closing_m}M remaining on {end_month_day}. The two segment lengths encode the exact amounts. The separate USD Reserve {reserve_alt}. Repurchases are discretionary. Sources: SEC 8-Ks and {legal_long}."
+      }
+    },
+    "observed-ranges": {
+      "spec": {
+        "headline": [
+          "{purchase_head}",
+          "{holding_head}"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks",
+        "measure": "Per BTC, at reported period ends",
+        "purchase_label": "Period averages",
+        "holding_label": "Overall average",
+        "qualification": "Fees included · Not market prices"
+      },
+      "post": {
+        "copy": [
+          "A purchase price is not the cost of the whole holding.\n\nAt reported period ends {scope_in}, Strategy's purchase-period averages ranged from about ${purchase_lo_k}k to ${purchase_hi_k}k per BTC; all-holdings averages from about ${holding_lo_1}k to ${holding_hi_1}k. Fees included; neither is a market quote."
+        ],
+        "source_reply": "Reported period ends, {obs_short}: purchase-period average costs ${purchase_lo}–${purchase_hi} per BTC; all-holdings average costs ${holding_lo}–${holding_hi}. Fees and expenses included. Zero-purchase periods omitted from purchase averages; these are not daily observations.",
+        "alt": "Time series of Strategy's reported period ends {obs_long}, on a labelled ${axis_lo} to ${axis_hi} per BTC scale. Each buying period's average purchase cost is a dot, from ${purchase_lo} to ${purchase_hi}; the all-holdings average cost is a highlighted line that stays between ${holding_lo} and ${holding_hi}. Zero-purchase periods have no dot. Fees and expenses included; these are reported costs, not market prices. Source: Strategy SEC 8-Ks."
+      }
+    },
+    "purposes": {
+      "spec": {
+        "headline": [
+          "Two cash labels.",
+          "Two different purposes."
+        ],
+        "source_line": "{retrieved_card} · strategy.com, SEC 8-K"
+      },
+      "post": {
+        "copy": [
+          "USD Cash and USD Reserve are different buckets on Strategy's dashboard.\n\nPer Strategy's 8-Ks, USD Cash may fund bitcoin buys and capital uses. The management-designated USD Reserve is intended to support preferred dividends and debt interest. {shared_limit}"
+        ],
+        "source_reply": "strategy.com definitions, retrieved {retrieved}: USD Cash excludes the USD Reserve and operating cash; the reserve is management-designated, not all balance-sheet cash. The {definition_8k_filed} 8-K: USD Cash may fund bitcoin buys, USD Reserve growth and broader capital management.",
+        "alt": "Two nonquantitative definition rows: USD Cash may fund bitcoin buys and broader capital uses, per Strategy's 8-K, and excludes the USD Reserve and ordinary operating cash. USD Reserve is management-designated liquidity intended to support preferred dividends and debt interest. No arrows, transfers or balance sizes are depicted. A shared limitation reads: {shared_limit} Source: Strategy dashboard notes, retrieved {retrieved}."
+      }
+    },
+    "holdings-path": {
+      "spec": {
+        "headline": [
+          "{hp_head_1}",
+          "{hp_head_2}"
+        ],
+        "measure": "BTC held at each 8-K period end",
+        "start_label": "{start_held}",
+        "mark_label": "{mark_held} by {mark_short}",
+        "end_label": "{end_held}",
+        "notes": [
+          "Net of {sold_btc} BTC sold in 2026",
+          "A count of BTC, not market value"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "About {share}% of the net rise in Strategy's bitcoin holdings in 2026 through {end_short} came by {mark_short}.\n\nBTC held rose about {growth}%, from {start_held} on {start_long} to {end_held} on {end_long}, net of {sold_btc} BTC sold. A count of bitcoin, not its market value."
+        ],
+        "source_reply": "Holdings from 8-Ks: {start_held} BTC ({start_short}), {mark_held} ({mark_short}), {end_held} ({end_short}). Net rise by {mark_short}: {rise_mark} of {rise_total} BTC, about {share_1}%. Net of {sold_btc} BTC sold.",
+        "alt": "Line chart of Strategy's BTC held at each weekly 8-K period end from {start_long} to {end_long}, with a non-zero vertical axis labelled at {tick_list} BTC. Holdings rise from {start_held} to {mark_held} by {mark_long}, the highlighted stretch, then stay between {flat_lo} and {flat_hi} BTC through {end_long}. That is about {share_1}% of the net rise by {mark_long}. Holdings are net of {sold_btc} BTC sold; the chart shows a count, not market value. Source: SEC 8-Ks."
+      }
+    },
+    "rate-path": {
+      "spec": {
+        "headline": [
+          "{rp_head_1}",
+          "{rp_head_2}"
+        ],
+        "measure": "Stated annual rate for each month",
+        "period_labels": "@period_labels",
+        "prior_label": "{prior_month}",
+        "notes": [
+          "Set monthly by Strategy; can change",
+          "Paid when declared · Not a return"
+        ],
+        "source_line": "{card_window} · 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "STRC's stated annual dividend rate rose from {prior}% for {prior_month_long} to {final}% for {final_from_long}, and stayed at {final}% through {last_month_long}, per Strategy's monthly 8-K rate announcements.\n\nThe rate is set monthly and can change. Dividends are paid when declared."
+        ],
+        "source_reply": "STRC rate 8-Ks, {first_ann_short} to {last_ann_short}: {month_rate_list}. Annual stated rates, set monthly. Dividends are paid when declared; this is not a yield or return.",
+        "alt": "Step chart of STRC's stated annual dividend rate for each month from {prior_month_long} to {last_month_long}, with a non-zero vertical axis labelled at {tick_list}. The rate rises from {prior}% to {final}% by {final_from_long}, then holds at {final}% through {last_month_long}, the highlighted stretch. Rates are set monthly and can change; dividends are paid when declared. Not a yield or return. Source: SEC 8-Ks."
+      }
+    },
+    "weekly-bars": {
+      "spec": {
+        "headline": [
+          "{wb_head_1}",
+          "{wb_head_2}"
+        ],
+        "measure": "BTC bought per weekly 8-K period",
+        "avg_label": "Line: prior 12-week avg, {avg_amt}",
+        "start_label": "{start_short}",
+        "end_label": "{end_short}: {latest_amt}",
+        "notes": [
+          "Weeks are 8-K periods ({span} days)"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "{wb_post_1} These periods span {span_words}{split_clause}. Purchases vary widely, so one period is not a trend."
+        ],
+        "source_reply": "Weekly 8-K {thing}, periods ended {start_short} to {end_short}, {end_year} ({unit_word}): {value_list}. Prior {n1}-period average: {avg_1}.",
+        "alt": "Bar chart of {thing} in each of Strategy's last {n} weekly 8-K reporting periods ({span_words} each{split_clause}), periods ended {start_long} to {end_long}, bars starting at zero. The latest period, {latest_amt}, is highlighted; a horizontal line marks the prior {n1}-period average of {avg_amt}. {zero_sentence}{clip_sentence}Source: SEC 8-Ks."
+      }
+    },
+    "capacity-bars": {
+      "spec": {
+        "headline": [
+          "{cb_head_1}",
+          "{cb_head_2}"
+        ],
+        "measure": "ATM: available for issuance and sale",
+        "security_labels": "@security_labels",
+        "notes": [
+          "Rounded to the nearest $0.1B",
+          "Capacity, not a plan to sell"
+        ],
+        "source_line": "As of {card_window} · SEC 8-K"
+      },
+      "post": {
+        "copy": [
+          "Strategy's ATM programs had about ${total_1}B available for issuance and sale as of {end_month_day}, {end_year}: {cap_list}. About {share}% of it is in {top_a} and {top_b}.\n\nAvailable capacity is what the programs allow, not a plan or commitment to sell."
+        ],
+        "source_reply": "8-K filed {filed_short}, ATM table, \"Available for Issuance and Sale\" as of {end_short}, $ millions: {cap_list_m}. Total {total_m}.",
+        "alt": "Horizontal bar chart of the amount available for issuance and sale under each of Strategy's ATM programs as of {long_end}, bars starting at zero: {cap_list}. The two largest, {top_a} and {top_b}, are highlighted: about {share}% of the ${total_1}B total. Capacity is not a plan to sell. Source: SEC 8-K."
+      }
+    },
+    "weekly-bars:atm": {
+      "spec": {
+        "headline": [
+          "{wb_head_1}",
+          "{wb_head_2}"
+        ],
+        "measure": "Net ATM proceeds per 8-K week",
+        "avg_label": "Line: prior 12-week avg, {avg_amt}",
+        "start_label": "{start_short}",
+        "end_label": "{end_short}: {latest_amt}",
+        "notes": [
+          "8-K periods ({span} days)",
+          "Net of sales commission"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "{wb_post_1} These periods span {span_words}{split_clause}. Net proceeds are presented net of sales commission; weekly amounts vary widely, so one period is not a trend."
+        ],
+        "source_reply": "Weekly 8-K {thing}, periods ended {start_short} to {end_short}, {end_year} ({unit_word}): {value_list}. Prior {n1}-period average: {avg_1}.",
+        "alt": "Bar chart of {thing} in each of Strategy's last {n} weekly 8-K reporting periods ({span_words} each{split_clause}), periods ended {start_long} to {end_long}, bars starting at zero. The latest period, {latest_amt}, is highlighted; a horizontal line marks the prior {n1}-period average of {avg_amt}. {zero_sentence}{clip_sentence}Source: SEC 8-Ks."
+      }
+    },
+    "weekly-bars:repurchase": {
+      "spec": {
+        "headline": [
+          "{wb_head_1}",
+          "{wb_head_2}"
+        ],
+        "measure": "Stock repurchases per 8-K week",
+        "avg_label": "Line: prior 12-week avg, {avg_amt}",
+        "start_label": "{start_short}",
+        "end_label": "{end_short}: {latest_amt}",
+        "notes": [
+          "8-K periods ({span} days)",
+          "Aggregate price paid, as reported"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "{wb_post_1} These periods span {span_words}{split_clause}. Weekly amounts vary widely, so one period is not a trend."
+        ],
+        "source_reply": "Weekly 8-K {thing}, periods ended {start_short} to {end_short}, {end_year} ({unit_word}): {value_list}. Prior {n1}-period average: {avg_1}.",
+        "alt": "Bar chart of {thing} in each of Strategy's last {n} weekly 8-K reporting periods ({span_words} each{split_clause}), periods ended {start_long} to {end_long}, bars starting at zero. The latest period, {latest_amt}, is highlighted; a horizontal line marks the prior {n1}-period average of {avg_amt}. {zero_sentence}{clip_sentence}Source: SEC 8-Ks."
+      }
+    },
+    "capacity-bars:atm_ytd": {
+      "spec": {
+        "headline": [
+          "{ay_head_1}",
+          "{ay_head_2}"
+        ],
+        "measure": "ATM net proceeds by program, {end_year}",
+        "security_labels": "@security_labels",
+        "notes": [
+          "Net of sales commission; rounded",
+          "Sum of every weekly 8-K ATM table"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "Strategy's ATM programs raised about ${total_1}B net {scope_in}, summing {n_tables} ATM tables in {n_8k} weekly 8-K filings: {cap_list}. About {share}% came from {top_a}.\n\nNet proceeds are presented net of sales commission."
+        ],
+        "source_reply": "Sum of the \"Net Proceeds\" column in {n_tables} weekly 8-K ATM tables, {long_window}, $ millions: {cap_list_m}. Total {total_m}.",
+        "alt": "Horizontal bar chart of Strategy's ATM net proceeds by program {scope_in}, summing {n_tables} ATM tables in {n_8k} weekly 8-K filings, bars starting at zero: {cap_list}. The largest, {top_a}, is highlighted: about {share}% of the ${total_1}B total. Net proceeds are presented net of sales commission. Source: SEC 8-Ks."
+      }
+    },
+    "series-path": {
+      "spec": {
+        "headline": [
+          "{sp_head_1}",
+          "{sp_head_2}"
+        ],
+        "measure": "USD Reserve at each weekly 8-K",
+        "peak_label": "${peak_b}B peak",
+        "end_label": "${end_b}B",
+        "notes": [
+          "Intended for preferred dividends",
+          "and debt interest, per the 8-K"
+        ],
+        "source_line": "{card_window} · SEC 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "Strategy's USD Reserve was ${end_b}B on {end_long}, about {below}% below the ${peak_b}B peak first reported for {peak_long}. It was ${start_b}B on {start_long}.\n\nThe 8-K says the Reserve is intended to support preferred dividends and debt interest."
+        ],
+        "source_reply": "USD Reserve balances in {n} weekly 8-K reports, {start_short} to {end_short}: ${start_b}B ({start_short}), ${peak_b}B (first reported {peak_short}, the highest), ${end_b}B ({end_short}). Latest vs peak: about {below_2}% lower.",
+        "alt": "Line chart of Strategy's USD Reserve in {n} weekly 8-K reports from {start_long} to {end_long}, with {axis_phrase}, ticks at {tick_list}. It rises from ${start_b}B to ${peak_b}B, first reported for {peak_long}, then declines to ${end_b}B, about {below}% below the peak; the decline is highlighted. The Reserve is intended to support preferred dividends and debt interest. Source: SEC 8-Ks."
+      }
+    },
+    "hero-stat": {
+      "spec": {
+        "headline": [
+          "{hs_head_1}",
+          "{hs_head_2}"
+        ],
+        "hero_label": "+{ytd}",
+        "measure": "BTC held: {base} to {held}",
+        "held_label": "Added in {end_year}",
+        "base_label": "{base_md} holdings",
+        "notes": [
+          "A count of bitcoin, not market value"
+        ],
+        "source_line": "As of {card_window} · SEC 8-Ks"
+      },
+      "post": {
+        "copy": [
+          "Strategy held {held} BTC on {end_long}, versus {base} on {base_short}: a {ytd} BTC increase, net of sales, per its 8-Ks.\n\nA bitcoin count, not market value."
+        ],
+        "source_reply": "8-K holdings: {base} BTC ({base_short}) and {held} BTC ({end_short}). Change in reported holdings: +{ytd} BTC.",
+        "alt": "Large figure: +{ytd} BTC added since {base_short}, the change in reported holdings, net of sales. Below it, one bar of the {held} BTC held on {end_long}: the {base} held on {base_short} in grey and the {ytd} added since highlighted. A bitcoin count, not market value. Source: SEC 8-Ks."
+      }
+    }
+  }
+}

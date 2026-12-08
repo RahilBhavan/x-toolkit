@@ -1,0 +1,100 @@
+{
+  "timezone": "America/Detroit",
+  "account": "Bhavanzim",
+  "sprint": {
+    "start": "2026-11-25",
+    "end": "2026-12-24",
+    "reviews": [
+      "2026-12-08",
+      "2026-12-24"
+    ]
+  },
+  "lanes": {
+    "btc": "Bitcoin & MSTR",
+    "rwa": "RWA & tokenization",
+    "ai": "AI engineering"
+  },
+  "light_days": [],
+  "hub": "..",
+  "ledger": "../exports/strategy-treasury-factory/ledger.json",
+  "factory": "../exports/strategy-treasury-factory",
+  "factory_scripts": "../.agents/skills/strategy-treasury-factory/scripts",
+  "preflight": "../.agents/skills/x-growth/scripts/preflight.py",
+  "contract": {
+    "made": 1,
+    "quick": 4,
+    "deadline": "21:00"
+  },
+  "light_contract": {
+    "made": 0,
+    "quick": 2
+  },
+  "checks": {
+    "13:00": 1,
+    "18:30": 3,
+    "21:00": "all"
+  },
+  "scout": {
+    "want": 4,
+    "max_age_hours": 12,
+    "max_candidates": 8
+  },
+  "private_dir": "private",
+  "metrics_script": "../.agents/skills/x-growth/scripts/metrics.py",
+  "batch": {
+    "slots": [
+      "08:30",
+      "10:30",
+      "12:30",
+      "14:30",
+      "16:30",
+      "19:00"
+    ],
+    "snapshot_days": 7,
+    "ahead_days": 3,
+    "auto_days": 3
+  },
+  "projects": {
+    "roots": [],
+    "owners": [
+      "RahilBhavan"
+    ],
+    "days": 7,
+    "max_projects": 25,
+    "max_commits": 15,
+    "readme_chars": 600,
+    "skip": [
+      "*-wt",
+      "*-wt-*",
+      "*-ci-repair-*",
+      "*-review-*",
+      "*-live",
+      "test",
+      "var",
+      "stats",
+      "RahilBhavan"
+    ],
+    "exclude": {},
+    "private_terms": [],
+    "max_evergreen": 5
+  },
+  "suggest": {
+    "enabled": false,
+    "model": "sonnet",
+    "claude": "claude",
+    "timeout_s": 420,
+    "max_text": 6,
+    "max_cards": 2,
+    "max_ammo": 6,
+    "show_in_morning": 3
+  },
+  "tots_project": "X desk alerts",
+  "tots_model": "claude-haiku-5-5",
+  "equity": {
+    "enabled": false,
+    "url": "http://127.0.0.1:8796",
+    "link": "http://127.0.0.1:8796/",
+    "timeout_s": 60,
+    "max_age_days": 7
+  }
+}

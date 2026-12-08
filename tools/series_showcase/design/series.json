@@ -1,0 +1,389 @@
+{
+  "design_owner": "QSL 5.0.0 / Rahil Bhavan Research, five series-scoped evidence-first systems (2026-11-12)",
+  "canvas": {
+    "width": 1080,
+    "height": 1350,
+    "feed_media_px": 326
+  },
+  "type_floor_px": {
+    "essential": 46,
+    "support": 38
+  },
+  "series": {
+    "asset": {
+      "name": "Behind the Asset",
+      "qsl": "route",
+      "layout": "clocks",
+      "promise": "Trace one asset through ownership, transfer, redemption and cash settlement.",
+      "colors": {
+        "paper": "#E8EEF2",
+        "ink": "#142C4D",
+        "accent": "#A62B18",
+        "on_accent": "#FFF8EF",
+        "band": "#142C4D",
+        "on_band": "#FFF8EF",
+        "muted": "#4A5D78",
+        "rule": "#B9C6D3",
+        "mid": "#4A5D78"
+      },
+      "fonts": {
+        "display": "Archivo",
+        "display_weight": 800,
+        "body": "Archivo",
+        "mono": "IBM Plex Mono"
+      },
+      "headline_px": 72,
+      "affinity": {
+        "swimlane": 3,
+        "excerpt": 2,
+        "record_diff": 1,
+        "bars": 1,
+        "stat": 1,
+        "line": 1,
+        "slope": 1,
+        "results_grid": 0
+      },
+      "voice": "Name the instrument, the holder and the clock. Say who can do what, when.",
+      "variant": "b"
+    },
+    "fde": {
+      "name": "Built for the Job",
+      "qsl": "correspondence",
+      "layout": "sheet",
+      "promise": "Build one business workflow from input to reviewed output.",
+      "colors": {
+        "paper": "#F1E9D8",
+        "ink": "#173F37",
+        "accent": "#174F46",
+        "on_accent": "#F1E9D8",
+        "band": "#174F46",
+        "on_band": "#F1E9D8",
+        "muted": "#4B5F57",
+        "rule": "#C9BFA8",
+        "mid": "#4B5F57"
+      },
+      "fonts": {
+        "display": "Gloock",
+        "display_weight": 400,
+        "body": "Archivo",
+        "mono": "IBM Plex Mono"
+      },
+      "headline_px": 76,
+      "affinity": {
+        "record_diff": 3,
+        "excerpt": 2,
+        "results_grid": 1,
+        "stat": 1,
+        "bars": 1,
+        "swimlane": 1,
+        "line": 0,
+        "slope": 0
+      },
+      "voice": "Show the row the tool touched and what it did with it. Name the exception it caught.",
+      "variant": "base"
+    },
+    "test": {
+      "name": "Break the Model",
+      "qsl": "correspondence",
+      "layout": "scoreboard",
+      "promise": "Turn an attractive claim into a falsifiable acceptance test.",
+      "colors": {
+        "paper": "#F1E9D8",
+        "ink": "#173F37",
+        "accent": "#174F46",
+        "on_accent": "#F1E9D8",
+        "band": "#173F37",
+        "on_band": "#F1E9D8",
+        "muted": "#4B5F57",
+        "rule": "#C9BFA8",
+        "mid": "#4B5F57"
+      },
+      "fonts": {
+        "display": "Archivo",
+        "display_weight": 750,
+        "body": "Archivo",
+        "mono": "IBM Plex Mono"
+      },
+      "headline_px": 70,
+      "affinity": {
+        "results_grid": 3,
+        "excerpt": 2,
+        "bars": 2,
+        "record_diff": 1,
+        "stat": 1,
+        "slope": 1,
+        "line": 0,
+        "swimlane": 0
+      },
+      "voice": "Say what was asked, what each model answered and which rule decided pass or fail.",
+      "variant": "r"
+    },
+    "paper": {
+      "name": "Paper to Playground",
+      "qsl": "relay",
+      "layout": "spine",
+      "promise": "Turn one research mechanism into an experiment the reader can change.",
+      "colors": {
+        "paper": "#F4EBDD",
+        "ink": "#221C18",
+        "accent": "#B3261E",
+        "on_accent": "#FFF7EC",
+        "band": "#B3261E",
+        "on_band": "#FFF7EC",
+        "muted": "#5E5249",
+        "rule": "#D5C6B0",
+        "mid": "#5E5249"
+      },
+      "fonts": {
+        "display": "Archivo",
+        "display_weight": 800,
+        "body": "Archivo",
+        "mono": "IBM Plex Mono",
+        "identifier": "Dela Gothic One"
+      },
+      "headline_px": 70,
+      "affinity": {
+        "line": 3,
+        "slope": 2,
+        "excerpt": 2,
+        "bars": 1,
+        "stat": 1,
+        "results_grid": 0,
+        "record_diff": 0,
+        "swimlane": 0
+      },
+      "voice": "Say what the paper claims, what your run changed and what moved.",
+      "variant": "r"
+    },
+    "play": {
+      "name": "Can You Run It?",
+      "qsl": "route",
+      "layout": "verdict",
+      "promise": "Give the reader a decision with a visible consequence and an inspectable model.",
+      "colors": {
+        "paper": "#E8EEF2",
+        "ink": "#142C4D",
+        "accent": "#A62B18",
+        "on_accent": "#FFF8EF",
+        "band": "#A62B18",
+        "on_band": "#FFF8EF",
+        "muted": "#4A5D78",
+        "rule": "#B9C6D3",
+        "mid": "#4A5D78"
+      },
+      "fonts": {
+        "display": "Archivo",
+        "display_weight": 800,
+        "body": "Archivo",
+        "mono": "IBM Plex Mono"
+      },
+      "headline_px": 72,
+      "affinity": {
+        "line": 3,
+        "bars": 2,
+        "stat": 2,
+        "slope": 1,
+        "excerpt": 1,
+        "record_diff": 0,
+        "results_grid": 0,
+        "swimlane": 0
+      },
+      "voice": "Name the decision, the line that flips it and which side the reader's numbers land on.",
+      "variant": "a"
+    }
+  },
+  "themes": {
+    "signal": {
+      "note": "near-white paper, true black ink, one vivid signal colour per series, hairline chrome",
+      "series": {
+        "asset": {
+          "paper": "#FAFAF7",
+          "ink": "#111111",
+          "muted": "#5C5C5C",
+          "rule": "#E2E2DC",
+          "accent": "#1F4BFF",
+          "on_accent": "#FFFFFF",
+          "band": "#1F4BFF",
+          "on_band": "#FFFFFF",
+          "mid": "#5C5C5C"
+        },
+        "fde": {
+          "paper": "#FAFAF7",
+          "ink": "#111111",
+          "muted": "#5C5C5C",
+          "rule": "#E2E2DC",
+          "accent": "#00804F",
+          "on_accent": "#FFFFFF",
+          "band": "#00804F",
+          "on_band": "#FFFFFF",
+          "mid": "#5C5C5C"
+        },
+        "test": {
+          "paper": "#FAFAF7",
+          "ink": "#111111",
+          "muted": "#5C5C5C",
+          "rule": "#E2E2DC",
+          "accent": "#D92D1A",
+          "on_accent": "#FFFFFF",
+          "band": "#D92D1A",
+          "on_band": "#FFFFFF",
+          "mid": "#5C5C5C"
+        },
+        "paper": {
+          "paper": "#FAFAF7",
+          "ink": "#111111",
+          "muted": "#5C5C5C",
+          "rule": "#E2E2DC",
+          "accent": "#C2410C",
+          "on_accent": "#FFFFFF",
+          "band": "#C2410C",
+          "on_band": "#FFFFFF",
+          "mid": "#5C5C5C"
+        },
+        "play": {
+          "paper": "#FAFAF7",
+          "ink": "#111111",
+          "muted": "#5C5C5C",
+          "rule": "#E2E2DC",
+          "accent": "#6D28D9",
+          "on_accent": "#FFFFFF",
+          "band": "#6D28D9",
+          "on_band": "#FFFFFF",
+          "mid": "#5C5C5C"
+        }
+      }
+    },
+    "night": {
+      "note": "near-black, off-white type, one bright accent per series; stands out in a white feed",
+      "series": {
+        "asset": {
+          "paper": "#0F1012",
+          "ink": "#F2F2EE",
+          "muted": "#A3A3A0",
+          "rule": "#2A2B2F",
+          "accent": "#7B97FF",
+          "on_accent": "#0F1012",
+          "band": "#7B97FF",
+          "on_band": "#0F1012",
+          "mid": "#A3A3A0"
+        },
+        "fde": {
+          "paper": "#0F1012",
+          "ink": "#F2F2EE",
+          "muted": "#A3A3A0",
+          "rule": "#2A2B2F",
+          "accent": "#3DDC97",
+          "on_accent": "#0F1012",
+          "band": "#3DDC97",
+          "on_band": "#0F1012",
+          "mid": "#A3A3A0"
+        },
+        "test": {
+          "paper": "#0F1012",
+          "ink": "#F2F2EE",
+          "muted": "#A3A3A0",
+          "rule": "#2A2B2F",
+          "accent": "#FF6B5E",
+          "on_accent": "#0F1012",
+          "band": "#FF6B5E",
+          "on_band": "#0F1012",
+          "mid": "#A3A3A0"
+        },
+        "paper": {
+          "paper": "#0F1012",
+          "ink": "#F2F2EE",
+          "muted": "#A3A3A0",
+          "rule": "#2A2B2F",
+          "accent": "#FF9A52",
+          "on_accent": "#0F1012",
+          "band": "#FF9A52",
+          "on_band": "#0F1012",
+          "mid": "#A3A3A0"
+        },
+        "play": {
+          "paper": "#0F1012",
+          "ink": "#F2F2EE",
+          "muted": "#A3A3A0",
+          "rule": "#2A2B2F",
+          "accent": "#BFA2FF",
+          "on_accent": "#0F1012",
+          "band": "#BFA2FF",
+          "on_band": "#0F1012",
+          "mid": "#A3A3A0"
+        }
+      }
+    },
+    "poster": {
+      "note": "each series owns a saturated field colour; black or white type; recognisable by colour alone",
+      "series": {
+        "asset": {
+          "paper": "#2440D8",
+          "ink": "#FFFFFF",
+          "muted": "#D5DCFF",
+          "rule": "#5068E2",
+          "accent": "#FFD84D",
+          "on_accent": "#111111",
+          "band": "#0E1B66",
+          "on_band": "#FFFFFF",
+          "mid": "#C8D1FA"
+        },
+        "fde": {
+          "paper": "#CFF5E3",
+          "ink": "#0B2B1E",
+          "muted": "#2C5746",
+          "rule": "#9EDCC0",
+          "accent": "#0B6B47",
+          "on_accent": "#FFFFFF",
+          "band": "#0B2B1E",
+          "on_band": "#CFF5E3",
+          "mid": "#46926F"
+        },
+        "test": {
+          "paper": "#FF5A45",
+          "ink": "#111111",
+          "muted": "#3B0F08",
+          "rule": "#FF8A7A",
+          "accent": "#111111",
+          "on_accent": "#FFFFFF",
+          "band": "#111111",
+          "on_band": "#FF5A45",
+          "mid": "#7A2418"
+        },
+        "paper": {
+          "paper": "#FFD43B",
+          "ink": "#141414",
+          "muted": "#4A3D00",
+          "rule": "#E3B500",
+          "accent": "#A11A0A",
+          "on_accent": "#FFD43B",
+          "band": "#141414",
+          "on_band": "#FFD43B",
+          "mid": "#8A7420"
+        },
+        "play": {
+          "paper": "#DCD0FF",
+          "ink": "#1B0E46",
+          "muted": "#45367A",
+          "rule": "#B9A6F2",
+          "accent": "#5B21D6",
+          "on_accent": "#FFFFFF",
+          "band": "#1B0E46",
+          "on_band": "#DCD0FF",
+          "mid": "#7360C0"
+        }
+      }
+    }
+  },
+  "default_theme": "poster",
+  "hill_climb": {
+    "date": "2026-11-12",
+    "record": "exports/series-showcase/hill-climb/RESULT.md",
+    "selected": {
+      "asset": "b",
+      "fde": "base",
+      "test": "r",
+      "paper": "r",
+      "play": "a"
+    }
+  }
+}

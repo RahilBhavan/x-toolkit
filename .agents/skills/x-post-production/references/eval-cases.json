@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "loop": "x-post-production copy step",
+  "cases": [
+    {
+      "id": "2026-11-12-can-you-run-it-poster",
+      "account": "personal",
+      "format": "visual",
+      "visual_kind": "numeric",
+      "claims": 3,
+      "quantitative": true,
+      "local_sources": [
+        "arithmetic.py"
+      ],
+      "incumbent_copy_review": "stale",
+      "control": "unreviewed",
+      "brief_sha256": "a53bffae5a85bba73052a23ef2213a17a681228252d73db414746fd347fb8efe",
+      "frozen_at": "2026-11-21T16:37:13Z",
+      "why": "numeric visual with uncertainty basis"
+    },
+    {
+      "id": "2026-11-12-claude-cache-clock",
+      "account": "personal",
+      "format": "thread",
+      "visual_kind": "none",
+      "claims": 1,
+      "quantitative": true,
+      "local_sources": [],
+      "incumbent_copy_review": "pass",
+      "control": "positive",
+      "brief_sha256": "e643da58702ca23920e2e252e7479bf5d3d60af44adeba3ebfe35b66dfa12cee",
+      "frozen_at": "2026-11-21T16:37:13Z",
+      "why": "personal text thread"
+    },
+    {
+      "id": "strategy-20261026-P001",
+      "account": "strategy",
+      "format": "visual",
+      "visual_kind": "illustration",
+      "claims": 1,
+      "quantitative": false,
+      "local_sources": [],
+      "incumbent_copy_review": "pass_below_4",
+      "control": "known_weak",
+      "brief_sha256": "a1745be2619b185b1a972266ee887bc84c05e8d761e539f212b1ebda5456a504",
+      "frozen_at": "2026-11-21T16:37:13Z",
+      "why": "client illustration"
+    },
+    {
+      "id": "strategy-20261026-P071",
+      "account": "strategy",
+      "format": "text",
+      "visual_kind": "none",
+      "claims": 1,
+      "quantitative": false,
+      "local_sources": [],
+      "incumbent_copy_review": "pass_below_4",
+      "control": "known_weak",
+      "brief_sha256": "e6c35bdba0f4b2083ad4ff5d6a37ed2db0c95ccc81d138d9721346c8c372fb54",
+      "frozen_at": "2026-11-21T16:37:13Z",
+      "why": "client text-only post"
+    },
+    {
+      "id": "strategy-20261026-P088",
+      "account": "strategy",
+      "format": "visual",
+      "visual_kind": "diagram",
+      "claims": 1,
+      "quantitative": false,
+      "local_sources": [],
+      "incumbent_copy_review": "pass",
+      "control": "positive",
+      "brief_sha256": "f3f782ec1028bba7545d6e8289ed2704057a8293b174a94ca20f37815a255814",
+      "frozen_at": "2026-11-21T16:37:13Z",
+      "why": "client diagram; only reviewable packet"
+    },
+    {
+      "id": "yc-rfs-03-20261102",
+      "account": "personal",
+      "format": "visual",
+      "visual_kind": "numeric",
+      "claims": 3,
+      "quantitative": true,
+      "local_sources": [
+        "source-snapshot.json",
+        "sources.json"
+      ],
+      "incumbent_copy_review": "none",
+      "control": "unreviewed",
+      "brief_sha256": "d8b3edb81a2303c1e8240d29f109db4dab29b2ba35e3728df4c1785efd8ebe7f",
+      "frozen_at": "2026-11-21T16:37:13Z",
+      "why": "numeric visual, three quantitative claims, uncertainty basis"
+    },
+    {
+      "id": "yc-rfs-05-20261103",
+      "account": "personal",
+      "format": "visual",
+      "visual_kind": "numeric",
+      "claims": 3,
+      "quantitative": true,
+      "local_sources": [
+        "independent-reproduction-r2.md",
+        "source-SEC-II-F.txt",
+        "source-results.md"
+      ],
+      "incumbent_copy_review": "changes_requested",
+      "control": "known_weak",
+      "brief_sha256": "0044ef08737f9ff6a77a7f271cc134b151c848efdc83be5ac98bad3c54e5fc8d",
+      "frozen_at": "2026-11-21T16:37:13Z",
+      "why": "longest and most qualified copy"
+    }
+  ]
+}

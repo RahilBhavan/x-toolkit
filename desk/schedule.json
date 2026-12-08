@@ -1,0 +1,19 @@
+{
+  "weekly": {
+    "Mon": ["BTC flagship: Sat Math Monday report within 1 h of Strategy's 8-K (run `desk satmath`)"],
+    "Tue": ["RWA flagship: a claim checked against chain data or a filing"],
+    "Wed": ["AI flagship: build log (what the agents did, cost, what broke)"],
+    "Thu": ["Ship day for the Strategy product of the week: finish, test, record the 10 s clip"],
+    "Fri": ["Week in three numbers: one post, one number per lane", "Strategy product release post (proof first, repo or page in reply)"],
+    "Sat": ["Write 3 bank takes (one per lane)"],
+    "Sun": ["Set up Monday: what to watch in tomorrow's 8-K", "Weekly scorecard arrives 15:00: pick one thing to double, one to drop"]
+  },
+  "products": [
+    {"week_of": "2026-11-23", "ship": "2026-11-30", "name": "Monday report v1", "what": "8-K to post + table in under an hour: BTC bought, price vs cost, MSTR ATM sold, STRC bought back, USD Reserve, sats per share (est.)"},
+    {"week_of": "2026-11-30", "ship": "2026-12-04", "name": "Preferred dividend coverage", "what": "Yearly STRC/STRK/STRF/STRD dividends vs the USD Reserve, as months covered, from the 10-Q and weekly 8-Ks"},
+    {"week_of": "2026-12-07", "ship": "2026-12-11", "name": "Filing diff", "what": "What changed in this week's 8-K vs last week's, line by line (small build; finals-safe)"},
+    {"week_of": "2026-12-14", "ship": "2026-12-18", "name": "Funding mix chart", "what": "Weekly flows since Jan: MSTR sold, preferreds sold, STRC bought back, BTC bought, reserve used (small build; finals-safe)"},
+    {"week_of": "2026-12-21", "ship": "2026-12-24", "name": "Treasury board v0", "what": "Strategy, Metaplanet, Twenty One, Strive, MARA: BTC held and BTC per share, each from its own filing"}
+  ],
+  "later": ["Capital stack explorer", "Ask-the-filings agent with a public accuracy test", "Price scenarios (labelled hypothetical)", "Earnings-day kit"]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "learning-notebook-starter",
+  "title": "Questions worth working through",
+  "summary": "A few examples of how a question can become a clearer model, a small experiment, and a useful next step.",
+  "status": "draft",
+  "voice_status": "illustrative",
+  "sources": [],
+  "posts": [
+    "A company can own more assets while each share represents less. The missing piece is the share count. To understand the change, compare both sides of the ratio.",
+    "What happens when a request succeeds but its response is lost? Sending it again can create a duplicate. A useful recovery design needs a way to recognize the original request.",
+    "A pipeline needs more than a path for data. What tells the sender that the next stage can accept it? That question leads to ready/valid handshakes, stalls, and backpressure."
+  ],
+  "cards": [
+    {
+      "id": "holdings-per-share", "kind": "note", "series": "Capital/365",
+      "title": "More holdings. Less per share?",
+      "body": "Total holdings and holdings per share answer different questions. A hypothetical company moves from 100 asset units and 10 shares to 180 asset units and 30 shares. Total holdings rise, but the ratio falls from 10 to 6 units per share.",
+      "export_body": "The denominator matters. More assets do not always mean more assets per share.",
+      "diagram": {"type": "ratio", "before": {"assets": 100, "shares": 10}, "after": {"assets": 180, "shares": 30}, "unit": "asset units"},
+      "caption": "Hypothetical arithmetic. Both periods use the same asset and share definitions.",
+      "alt": "Before: 100 asset units divided by 10 shares is 10 units per share. After: 180 divided by 30 is 6. Total assets rise while units per share fall.",
+      "question": "Which share definition should a real comparison use?",
+      "sources": []
+    },
+    {
+      "id": "ratio-chart", "kind": "note", "series": "Capital/365",
+      "title": "Make the comparison visible",
+      "body": "A ratio chart can show the per-share change without confusing it with the growth in total holdings. These bars reuse the same hypothetical arithmetic. They are not market data.",
+      "export_body": "Compare the ratio using the same units and definition in both periods.",
+      "diagram": {"type": "bars", "unit": "units per share", "basis": "Hypothetical periods; not market observations", "values": [{"label": "Before", "value": 10}, {"label": "After", "value": 6}]},
+      "caption": "Hypothetical values: 10 before, 6 after. Zero-based axis; units per share.",
+      "alt": "A zero-based bar chart compares 10 units per share before with 6 after, a 40 percent decrease in this hypothetical example.",
+      "question": "What else would need checking before applying this to a real company?",
+      "sources": []
+    },
+    {
+      "id": "lost-response", "kind": "project", "series": "Agent operations",
+      "title": "A timeout leaves a question",
+      "body": "A client sends a request, the service performs the action, and the response is lost. The client sees a timeout. That observation does not establish that the action failed. This is a conceptual recovery example, not a report of a production fix.",
+      "export_body": "The action can succeed even when the client never receives the response.",
+      "diagram": {"type": "flow", "nodes": ["Send request", "Action succeeds", "Response lost"], "labels": ["accepted", "timeout seen"]},
+      "caption": "Conceptual sequence: lost response does not prove failed action.",
+      "alt": "A request reaches a service, the action succeeds, and the response is lost. The client observes a timeout after a successful action.",
+      "question": "How can a retry recognize the original operation?",
+      "sources": []
+    },
+    {
+      "id": "retry-comparison", "kind": "project", "series": "Agent operations",
+      "title": "Recognize the original request",
+      "body": "Compare a blind resubmission with a retry that reuses an operation identifier. The identifier is helpful only when the service stores and enforces its meaning. A client-side label alone cannot prevent duplicates.",
+      "export_body": "A stable ID helps only when the service checks and enforces it.",
+      "diagram": {"type": "comparison", "left": {"title": "Blind retry", "lines": ["Send again", "May repeat action"]}, "right": {"title": "Same operation ID", "lines": ["Check stored outcome", "Return or resume safely"]}},
+      "caption": "Conceptual comparison. Safe behavior depends on the service contract.",
+      "alt": "Blind retry may repeat an action. Reusing an operation ID permits checking a stored outcome, provided the service enforces the ID contract.",
+      "question": "What happens if the service crashes before recording the result?",
+      "sources": []
+    },
+    {
+      "id": "pipeline-handshake", "kind": "project", "series": "CE/365",
+      "title": "When can the next stage accept data?",
+      "export_title": "Can the next stage accept data?",
+      "body": "In a ready/valid handshake example, the sender indicates available data and the receiver indicates capacity. A transfer occurs when both conditions hold. Stalls require the sender to keep the pending data stable according to the protocol. This is a learning diagram, not a measured hardware implementation.",
+      "export_body": "A transfer needs available data and capacity in the next stage.",
+      "diagram": {"type": "flow", "nodes": ["Data available", "Receiver ready", "Transfer"], "labels": ["valid", "both hold"]},
+      "caption": "Conceptual handshake: transfer when ready and valid both hold.",
+      "alt": "The sender has valid data and the receiver is ready; together these conditions permit a transfer. This is a conceptual relationship, not a timing waveform.",
+      "question": "What must stay stable while the receiver is not ready?",
+      "sources": []
+    },
+    {
+      "id": "open-question", "kind": "question", "series": "Learning notes",
+      "title": "What would change this explanation?",
+      "body": "A useful learning note can end with the assumption it depends on. A good next step might be a counterexample, a small simulation, or asking someone who understands the mechanism better. It does not need a polished conclusion.",
+      "export_body": "Try a counterexample. State the assumption. Keep the next question open.",
+      "diagram": {"type": "flow", "nodes": ["Current model", "Counterexample", "Revised model"], "labels": ["test", "learn"]},
+      "caption": "An illustrative learning loop, not a claim about Rahil's experience.",
+      "alt": "A current model is tested against a counterexample, leading to a revised model.",
+      "question": "What evidence would make you change your mind?",
+      "sources": []
+    }
+  ]
+}

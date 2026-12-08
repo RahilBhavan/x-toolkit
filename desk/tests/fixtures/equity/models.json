@@ -1,0 +1,253 @@
+{
+ "as_of": "2026-11-25",
+ "sources": {
+  "registry": "control/models.json",
+  "notes": "tools/equity_desk/model_notes.json"
+ },
+ "models": [
+  {
+   "id": "SML-001",
+   "title": "Input layer",
+   "group": "Data pipeline",
+   "question": "Can a model input be traced to its source?",
+   "papers": null,
+   "as_of": "2026-07-22",
+   "stage": "merged",
+   "summary": "The loader requires provenance before a value can enter the model.",
+   "headline": "The loader requires provenance before a value can enter the model.",
+   "headline_as_of": "2026-07-22",
+   "difference": null,
+   "blocks": [
+    "It checks the structure of accepted inputs.",
+    "Read the URL, filing accession, field location and retrieval date beside the value.",
+    "An input can be checked against the same Strategy filing or market record later.",
+    "Extracted values must pass a separate acceptance step."
+   ],
+   "doc": "docs/research-brief.md",
+   "review": null,
+   "sources": {
+    "documentation": "docs/research-brief.md",
+    "result": "models.inputs.load_snapshot",
+    "registry": "control/models.json"
+   },
+   "figures": {
+    "as_of": "2026-07-22",
+    "source": "models.inputs.load_snapshot",
+    "mode": "live",
+    "values": [
+     {
+      "label": "BTC holdings, worked input",
+      "value": "843,775 BTC"
+     }
+    ]
+   }
+  },
+  {
+   "id": "SML-008",
+   "title": "Structural credit",
+   "group": "Credit and preferreds",
+   "question": "What is the chance BTC falls below the level backing a given claim?",
+   "papers": "Strategy BTC Credit methodology",
+   "as_of": "2026-11-25",
+   "stage": "in_review",
+   "summary": "The published run showed a higher probability of dipping below STRC's floor before the endpoint than of finishing below it.",
+   "headline": "The published run showed a higher probability of dipping below STRC's floor before the endpoint than of finishing below it.",
+   "headline_as_of": "2026-11-22",
+   "difference": "The published November 22 run gave a 12.9% STRC touch probability. The live figure uses November 25 BTC and preferred quotes.",
+   "blocks": [
+    "The model compares a BTC price path with the price at which collateral would cover the stated claims.",
+    "A barrier crossing measures modeled collateral coverage. Cash timing and recovery determine actual losses.",
+    "It indicates where coverage could become thin before a payment horizon ends.",
+    "BTC return and volatility, claim priority and the horizon determine the probability."
+   ],
+   "doc": "docs/findings/credit-stress.md",
+   "review": "docs/findings/credit-stress-review.md",
+   "sources": {
+    "documentation": "docs/findings/credit-stress.md",
+    "result": "models.structural.strategy_metrics",
+    "registry": "control/models.json",
+    "review": "docs/findings/credit-stress-review.md"
+   },
+   "figures": {
+    "as_of": "2026-11-25",
+    "source": "models.structural.strategy_metrics",
+    "mode": "live",
+    "values": [
+     {
+      "label": "STRC below floor at duration",
+      "value": "6.55%"
+     },
+     {
+      "label": "STRC touches floor by duration",
+      "value": "14.01%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "SML-010",
+   "title": "mNAV premium",
+   "group": "Premium",
+   "question": "Can the mNAV premium be forecast out of sample?",
+   "papers": null,
+   "as_of": "2026-11-25",
+   "stage": "merged",
+   "summary": "None of the 240 forecast comparisons significantly beat a random walk.",
+   "headline": "None of the 240 forecast comparisons significantly beat a random walk.",
+   "headline_as_of": "2026-11-25",
+   "difference": null,
+   "blocks": [
+    "The study fits historical premium changes and tests on later periods.",
+    "Positive out-of-sample R² indicates a smaller squared error than the baseline.",
+    "The desk uses mNAV for explanation and stress scenarios.",
+    "The historical net multiple uses a basic-share proxy and results depend on the benchmark."
+   ],
+   "doc": "docs/models/SML-010.md",
+   "review": null,
+   "sources": {
+    "documentation": "docs/models/SML-010.md",
+    "result": "docs/findings/data/equity-desk-published.json",
+    "registry": "control/models.json",
+    "publication": "docs/models/SML-010.md"
+   },
+   "figures": {
+    "as_of": "2026-11-25",
+    "publication": "docs/models/SML-010.md",
+    "values": [
+     {
+      "label": "Positive forecast cells",
+      "value": "3 / 240"
+     },
+     {
+      "label": "Significantly better",
+      "value": "0"
+     }
+    ],
+    "source": "docs/findings/data/equity-desk-published.json",
+    "mode": "cached"
+   }
+  },
+  {
+   "id": "SML-016",
+   "title": "Justified mNAV premium",
+   "group": "Premium",
+   "question": "What mNAV can issuance capacity justify?",
+   "papers": "Berk–Stanton (2007); Lee–Shleifer–Thaler (1991)",
+   "as_of": "2026-11-25",
+   "stage": "merged",
+   "summary": "The model gives 0.641× justified net mNAV versus 0.939× observed on its peer-normalized basis.",
+   "headline": "0.641x justified vs 0.939x observed",
+   "headline_as_of": "2026-11-25",
+   "difference": "The desk's own mark is 0.938×. The 0.939× comparison includes secured loans and uses the peer share count.",
+   "blocks": [
+    "This values future issuance gains and recurring cash commitments relative to net BTC assets.",
+    "The result is the model's value at the observed share quote.",
+    "It estimates how much financing might add to or subtract from Strategy's treasury value over time.",
+    "The duration of issuance gains, financing costs and when investors realize value drive the multiple."
+   ],
+   "doc": "docs/models/SML-016.md",
+   "review": "docs/reviews/SML-016-review.md",
+   "sources": {
+    "documentation": "docs/models/SML-016.md",
+    "result": "models.justified_premium.strategy_case",
+    "registry": "control/models.json",
+    "review": "docs/reviews/SML-016-review.md"
+   },
+   "figures": {
+    "as_of": "2026-11-25",
+    "source": "models.justified_premium.strategy_case",
+    "mode": "live",
+    "values": [
+     {
+      "label": "Justified net mNAV",
+      "value": "0.641×"
+     },
+     {
+      "label": "Peer-basis observed net mNAV",
+      "value": "0.939×"
+     }
+    ]
+   }
+  },
+  {
+   "id": "SML-018",
+   "title": "BTC demand elasticity",
+   "group": "Bitcoin",
+   "question": "How much does $1B of net demand move BTC?",
+   "papers": "Gabaix–Koijen GIV; Koijen–Yogo (2019)",
+   "as_of": "2026-11-25",
+   "stage": "merged",
+   "summary": "Across 69 weeks the purchase-week estimate was +$22 per $1 bought, with a $19.8 standard error. The prior-week estimate was +$27.9 (SE $10.9).",
+   "headline": "69 weeks: purchase-week multiplier +$22 per $1 (SE $19.8), not significant; prior-week placebo +$27.9 (SE $10.9): Strategy buys after BTC rises",
+   "headline_as_of": "2026-11-25",
+   "difference": null,
+   "blocks": [
+    "The study compares Strategy's BTC buying and returns across weekly windows.",
+    "The stronger prior-week relationship points to purchases following BTC moves. The purchase-week estimate is imprecise.",
+    "It limits what the desk can infer about Strategy's effect on BTC price.",
+    "Other buyers and common market moves can affect both purchases and returns."
+   ],
+   "doc": "docs/models/SML-018.md",
+   "review": "docs/reviews/SML-018-review.md",
+   "sources": {
+    "documentation": "docs/models/SML-018.md",
+    "result": "models.btc_demand_elasticity.strategy_history_multipliers",
+    "registry": "control/models.json",
+    "review": "docs/reviews/SML-018-review.md"
+   },
+   "figures": {
+    "as_of": "2026-11-25",
+    "source": "models.btc_demand_elasticity.strategy_history_multipliers",
+    "mode": "live",
+    "values": [
+     {
+      "label": "Purchase-week estimate per $1",
+      "value": "$22.05"
+     },
+     {
+      "label": "Prior-week estimate per $1",
+      "value": "$27.91"
+     }
+    ]
+   }
+  },
+  {
+   "id": "SML-026",
+   "title": "Equity desk",
+   "group": "The desk",
+   "question": "What drove MSTR and how do equity scenarios compare with option prices and credit thresholds?",
+   "papers": null,
+   "as_of": "2026-11-25",
+   "stage": "merged",
+   "summary": "",
+   "headline": "The desk reconciles MSTR returns and compares conditional equity scenarios with option-implied outcomes and credit thresholds.",
+   "headline_as_of": "2026-11-25",
+   "difference": null,
+   "blocks": [
+    "The desk combines attribution, financing scenarios, option prices, premium comparisons, credit stress and forecast scoring.",
+    "Use each panel's date and assumptions when comparing its output with another panel.",
+    "It brings views of the same treasury and capital structure together.",
+    "Market prices, filing dates and option snapshots can have different timestamps."
+   ],
+   "doc": "docs/models/SML-026.md",
+   "review": "docs/reviews/SML-026-review.md",
+   "sources": {
+    "documentation": "docs/models/SML-026.md",
+    "result": "docs/specs/SML-026-equity-desk.md",
+    "registry": "control/models.json",
+    "review": "docs/reviews/SML-026-review.md"
+   },
+   "figures": {
+    "as_of": "2026-11-25",
+    "source": "docs/specs/SML-026-equity-desk.md",
+    "mode": "published",
+    "values": [
+     {
+      "label": "Desk views",
+      "value": "7"
+     }
+    ]
+   }
+  }
+ ]
+}

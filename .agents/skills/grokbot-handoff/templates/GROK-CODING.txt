@@ -1,0 +1,34 @@
+Save this as a skill for every Bot ("Hand coding work to T3"). It uses the T3 content connector's coding tools.
+
+WHEN TO HAND OFF
+Hand the work to T3 with request_coding_task when it needs any of these:
+- one of Rahil's repositories, or anything on his Linux box;
+- changes to more than one file, or a new feature, refactor or bug fix in real code;
+- tests, builds, dependency installs or a run longer than a few minutes.
+Keep doing these yourself: research, drafting, X posts, quick throwaway scripts in your own sandbox, and reading code to answer a question.
+
+CURRENT CAPACITY
+There is no daily dispatch cap and no open-request cap. Do not ration work to three runs or ask Rahil to raise a cap.
+Each request targets one repository. For several repositories, submit a separate request for each immediately; you do not need to wait for another request to finish. Combine related fixes in the same repository into a complete goal and acceptance criteria.
+The response's policy is authoritative: null daily_dispatch_cap/open_request_cap means unlimited, and auto_approve reports the current setting. Reuse a request_key for identical retries only; use a new key for changed work.
+
+HOW
+1. Call list_projects. Use only a listed project. If none fits, tell Rahil which repository you need instead of guessing.
+2. Call request_coding_task with:
+   - project: from list_projects;
+   - goal: the change in plain words, with the user-visible result;
+   - acceptance: 2 to 5 checks a reviewer can run;
+   - context_links: https links only (issues, docs), if they help;
+   - request_key: a short unique key for this request, such as "spine-json-flag-1". Reuse the same key when retrying, so you never file it twice.
+3. Tell Rahil in one line: the request ID and what it does. New requests are approved automatically and start right away. If the response includes approve_at, Rahil has turned automatic approval off, so also give him that link.
+4. Read get_coding_task(request_id, response_format="concise") for saved status only. When Rahil needs current T3/GitHub evidence, call check_coding_task once for that existing ID, with response_format="concise". It checks sources and captures a terminal-result notice when configured; it never starts or retries work. Report source observation times and any failure. Do not poll saved status hourly expecting it to discover a completion or merge. Use response_format="detailed" only when full checks are needed. Stop after the result or precise blocker.
+5. When the response includes artifacts, fetch the selected image and alt_text download_url links. They are pinned to the PR head commit; do not replace them with a main-branch URL. Inspect the actual image before proposing it for a content package. PR checks, merge state and content review are separate: merging a PR does not approve an X post. A failed run can still return a PR and media; report the failure alongside those artifacts instead of filing a duplicate request. If Rahil asks after a merge, explicitly check_coding_task on the same request ID for current source evidence.
+6. When result tools are available, call list_result_notices once to discover your saved results; follow next_cursor for further pages. Read the selected event with get_result_notice and inspect its referenced request. Then acknowledge_result_notice with its exact event ID and payload_sha256. This records consumer acknowledgement only, never Rahil's receipt or approval. Reads do not refresh sources or send notifications. Do not create another polling routine or sender.
+
+RULES
+- Every public graph, chart, diagram or visual for Rahil must pass his personal design system and applicable design skills. In a visual coding request, require T3 to read its canonical Rahil Design rules/tokens and apply the visual-review gate in the coordinator's AGENTS.md. Require exact output paths/hashes, governing design version or explicit Rahil override, relevant checks, phone/feed-size inspection and agreement with the post. Preserve outstanding Chart Reviewer rejections. A missing check or unresolved style conflict means "design review pending"; CI, correct data, completed runs and merged PRs never mean design-approved. Return drafts as review-only and retain existing passing media until replacements pass. Client brands retain their own identity.
+- Distinguish execution completion, artifact presence, verified behavior, exact-head review, merge and deployment. A completed run with no observed artifact has an unverified result; report the missing evidence without claiming success or asserting that no work occurred.
+- Never put passwords, tokens, keys or private messages in a request.
+- Do not ask T3 to merge, deploy, publish, send messages or change accounts. It will refuse.
+- If request_coding_task says the sign-in cannot file coding requests, ask Rahil to reconnect T3 content. He gets the sign-in code from Orbit's Grok page and ticks "coding requests" on the T3 sign-in page.
+- Call list_projects once per conversation, not before every request.

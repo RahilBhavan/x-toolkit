@@ -1,0 +1,136 @@
+{
+ "schema": "showcase/1",
+ "series": "play",
+ "episode_id": "price-breakeven",
+ "is_fixture": true,
+ "number": 4,
+ "point": "threshold",
+ "headline": "if at least 84 of your 100 customers stay.",
+ "dek": "",
+ "caveat": "Revenue only; costs not modeled.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "curve",
+   "kind": "series",
+   "x_label": "customers kept of 100",
+   "y_label": "Monthly revenue",
+   "unit_prefix": "$",
+   "zero_baseline": false,
+   "lines": [
+    {
+     "name": "$12",
+     "points": [
+      [
+       60,
+       720
+      ],
+      [
+       62,
+       744
+      ],
+      [
+       64,
+       768
+      ],
+      [
+       66,
+       792
+      ],
+      [
+       68,
+       816
+      ],
+      [
+       70,
+       840
+      ],
+      [
+       72,
+       864
+      ],
+      [
+       74,
+       888
+      ],
+      [
+       76,
+       912
+      ],
+      [
+       78,
+       936
+      ],
+      [
+       80,
+       960
+      ],
+      [
+       82,
+       984
+      ],
+      [
+       84,
+       1008
+      ],
+      [
+       86,
+       1032
+      ],
+      [
+       88,
+       1056
+      ],
+      [
+       90,
+       1080
+      ],
+      [
+       92,
+       1104
+      ],
+      [
+       94,
+       1128
+      ],
+      [
+       96,
+       1152
+      ],
+      [
+       98,
+       1176
+      ],
+      [
+       100,
+       1200
+      ]
+     ],
+     "emphasis": true
+    }
+   ],
+   "threshold": {
+    "y": 1000,
+    "label": "Old revenue $1,000"
+   },
+   "marks": [
+    {
+     "line": "$12",
+     "x": 84,
+     "label": "84 kept"
+    }
+   ]
+  }
+ ],
+ "hook": "Raise the price from $10 to $12?",
+ "hero": [
+  {
+   "value": "Yes",
+   "label": "if at least 84 stay"
+  }
+ ],
+ "post": "Raising your price from $10 to $12 sounds risky. Here's exactly how many customers you can lose before it costs you. (At $15, break-even drops to 67 kept.)"
+}

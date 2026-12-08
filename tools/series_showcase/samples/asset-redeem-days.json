@@ -1,0 +1,53 @@
+{
+ "schema": "showcase/1",
+ "series": "asset",
+ "episode_id": "redeem-days",
+ "is_fixture": true,
+ "number": 4,
+ "point": "compare",
+ "headline": "Same request, four funds: only one pays out the same day, in USDC.",
+ "dek": "",
+ "caveat": "Product names hidden; sample values.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "days",
+   "kind": "values",
+   "unit_label": "Business days from request to payout",
+   "zero_baseline": true,
+   "items": [
+    {
+     "label": "Fund A (pays in USDC)",
+     "value": 0,
+     "emphasis": true
+    },
+    {
+     "label": "Fund B",
+     "value": 1
+    },
+    {
+     "label": "Fund C",
+     "value": 2
+    },
+    {
+     "label": "Fund D",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "hero": [
+  {
+   "value": "3",
+   "label": "days, slowest fund"
+  },
+  {
+   "value": "0",
+   "label": "days, fastest fund"
+  }
+ ],
+ "post": "If you hold a tokenized fund, when do you actually get paid? I lined up four redemption rules side by side. Same request, very different waits."
+}

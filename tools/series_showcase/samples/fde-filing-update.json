@@ -1,0 +1,52 @@
+{
+ "schema": "showcase/1",
+ "series": "fde",
+ "episode_id": "filing-update",
+ "is_fixture": true,
+ "number": 6,
+ "point": "verdict",
+ "headline": "The tool refused 2 of 3 filing updates. Both refusals were right.",
+ "dek": "",
+ "caveat": "Fixture filing; no customer use yet.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "rows",
+   "kind": "record_change",
+   "record": "FY2025 model",
+   "rows": [
+    {
+     "field": "Revenue FY25",
+     "source": "$120.4m",
+     "current": "$118.0m",
+     "action": "write"
+    },
+    {
+     "field": "Revenue FY24",
+     "source": "$100.0m",
+     "current": "$100.0m",
+     "action": "keep"
+    },
+    {
+     "field": "Op. income",
+     "source": "$9.1m FY24",
+     "current": "$8.7m FY24",
+     "action": "hold",
+     "reason": "source period is restated"
+    },
+    {
+     "field": "Shares",
+     "source": "41,200k",
+     "current": "41.2m",
+     "action": "flag",
+     "reason": "unit change only; confirm before writing"
+    }
+   ]
+  }
+ ],
+ "hook": "New filing, old model:",
+ "post": "I pointed my filing-to-model tool at a new 10-K. It found 3 updates and wrote only 1. The two it held back were the interesting part."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "drag-the-number-break-even-curve",
+  "set": "x-week-2026-10-19",
+  "template": "rahil-design-3.3-card",
+  "accent_meaning": "title-value",
+  "reader": "Frontend or DeFi product engineer on X, phone width",
+  "decision": "Distrust a headline-APY break-even; try the calculator's realized-rate input",
+  "point": "A $10 deposit breaks even in 3 days at the 23.13% APY the vault showed and 10 days at its 5.87% realized share-price growth.",
+  "comparison": "Same vault, deposit and gas; only the APY input changes",
+  "question": "deviation from a reference",
+  "form": "step",
+  "title": "Same $10, 3 days or 10 days",
+  "subtitle": "Beefy's PancakeSwap WETH-USDC vault on Base, Aug 11 to Oct 17. Only the APY input changes.",
+  "caption": "Break-even = ceil(gas in and out / daily yield). Gas estimated, $0.014 round trip. Share price in LP tokens. 67 daily snapshots. Source: Yield/Fidelity export, Oct 17.",
+  "encodings": [
+    {
+      "mark": "step",
+      "axis_min": 0,
+      "scale": "log",
+      "scale_labeled": true,
+      "series": 2
+    }
+  ],
+  "accents": 1,
+  "estimates": {
+    "present": true,
+    "labeled": true,
+    "treatment": "lighter"
+  },
+  "sources": [
+    {
+      "title": "Yield/Fidelity monitor export",
+      "url": "https://yield.rahilbhavan.com/api/export",
+      "as_of": "2026-10-17T16:36Z"
+    }
+  ],
+  "alt": "Step chart of days needed to earn back $0.014 of estimated Base gas against deposit size from $5 to $200 on a log scale. At the 23.13% time-weighted APY a $10 deposit takes 3 days; at the 5.87% realized share-price growth it takes 10 days. The lines meet at 1 day from $93.",
+  "sizes_checked": [
+    "square 1080x1080",
+    "landscape 1200x675"
+  ],
+  "feed_width_viewed": true,
+  "min_label_px": 18,
+  "point_px": 78,
+  "contrast_min": 6.9,
+  "five_second_test": {
+    "by": "agent",
+    "result": "read '3 days or 10 days' at 400 px"
+  },
+  "warn_reasons": {
+    "agent self-test": "no outside reader before Oct 24; ask one before posting"
+  }
+}

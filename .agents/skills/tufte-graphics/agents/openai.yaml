@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tufte Graphics"
+  short_description: "Honest, low-clutter charts and figures from Tufte's rules"
+  default_prompt: "Use $tufte-graphics to review this chart for integrity, ink and labels."

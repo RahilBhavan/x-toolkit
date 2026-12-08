@@ -1,0 +1,70 @@
+{
+ "as_of": "2026-11-25",
+ "sources": {
+  "market": [
+   "data/inputs/market/mstr-daily.json",
+   "data/inputs/market/btc-usd-daily.json"
+  ],
+  "filings": [
+   "data/inputs/shares/2026-09-30.json",
+   "data/inputs/claims/2026-09-30.json",
+   "data/inputs/8k/0001193125-26-470961.json"
+  ],
+  "definition": "data/inputs/2026-07-22-strategy-metrics-deck.json",
+  "structural": "models/structural.py",
+  "structural_preferred": "data/inputs/market/strc-daily.json",
+  "waterfall": "docs/specs/credit-stress-test.md",
+  "reflexivity": "docs/models/SML-017.md",
+  "elasticity_history": "data/inputs/history/strategy-history.json",
+  "strc_model": "docs/models/SML-015.md",
+  "strc_market": "data/inputs/market/strc-daily.json",
+  "strc_bill_rate": "data/inputs/market/tbill-13w.json",
+  "reserve": "docs/models/SML-014.md",
+  "claim_stack": "data/inputs/claims/2026-09-30.json"
+ },
+ "definition": "Strategy July 2026 net definition: mNAV = MSTR price / Net BPS in USD",
+ "balance_sheet_as_of": "2026-11-22",
+ "btc_price": "60383.51",
+ "mnav": "0.9377458582142839463210108764",
+ "strc_touch": 0.1401243361621856,
+ "loop_gain": 0.0,
+ "max_loop_gain": 0.0029717112946965516,
+ "elasticity_as_of": "2026-11-20",
+ "issuance_breakeven": "1.010101010101010101010101010",
+ "haircut": "0",
+ "tranches": [
+  {
+   "ticker": "STRC",
+   "impairment_btc_usd": "12688.04682223175007782169728"
+  },
+  {
+   "ticker": "STRF",
+   "impairment_btc_usd": "3779.517211810103311973969376"
+  },
+  {
+   "ticker": "STRE",
+   "impairment_btc_usd": "13720.67672573284545491921227"
+  },
+  {
+   "ticker": "STRK",
+   "impairment_btc_usd": "15367.64743540799126047656245"
+  },
+  {
+   "ticker": "STRD",
+   "impairment_btc_usd": "17015.02657684378689188951081"
+  }
+ ],
+ "strc_as_of": "2026-11-25",
+ "strc_threshold": {
+  "cost_bps": 100,
+  "intervals": [
+   {
+    "lower_btc_price_usd": "2348.96",
+    "upper_btc_price_usd": "29928.60",
+    "coverage_at_upper": 1.9395424925769111
+   }
+  ]
+ },
+ "reserve_as_of": "2026-11-25",
+ "reserve_months": "30.63"
+}

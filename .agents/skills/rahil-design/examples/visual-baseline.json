@@ -1,0 +1,19 @@
+{
+  "firefox": "157.0",
+  "scenes": {
+    "holdings-per-share": "27ff43320aadec48aa533e60859e4418e4a9af203a6a8efec995dd017a4a8abb",
+    "lost-response": "5b371a4a3bba44b47ea9abd70135fc6b3a25e5c53e2e56e8d51c1f4dae82dbb0",
+    "open-question": "51e5bebfc13cf2292305306f86ffac1c51bc11654e4aee117790865da835f264",
+    "pipeline-handshake": "ce2b0565fd65abab2de71ed896111ecbe8ecf8e15e8305b6a38e37df5429a07b",
+    "ratio-chart": "1148c8a6d42583186cd6e31dd68bf139ad76fb52405139b1ece9993095866bf4",
+    "retry-comparison": "4d2ff889835d01ecf48c335fa0cea081661e28f9734e706b9b770f0ccdcd36b4",
+    "index-1200": "86c4ba5da1968d32794fb637d817bcce017a4f29bf4eeb8c86f67eeff282ea96",
+    "index-390": "3e0ef88a2dd5e317b89360c33cdd489c467133bb01926d4554987ffa0414cb99",
+    "artefact-1200": "e3f4040e516e94267f579420d6ae21369e0a31407d4e2e657f6ac1fe6667b616",
+    "artefact-390": "9bf17db647d8b460004fabbbf68144b4f7435d4deb3dfef673c2141ab449fd6e",
+    "square-holdings-per-share": "87b51ca476ececbe3ccdaf59051ec9d64d0c16705c6ac652c707e6971a914849",
+    "square-lost-response": "ead75a1efa2a205d5372fc8bf5b691e36d49702b7c84b95c1bf5edbc99418e51",
+    "portrait-holdings-per-share": "ca1795fcd652c520bfa1d6280ad55394b3af0f5ba678cbd6cf9c28f049ac7929",
+    "portrait-lost-response": "6679eb4b0c9a20b0e3203d75e937ed74fbb1632513741fad9e41fc77da43b658"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "should_trigger": [
+    "Check this thread before it goes to Grok Bot",
+    "Draft the Sats per Share post for Tuesday",
+    "Which accounts should I reply to today for the BitMine series?",
+    "Rewrite my X bio for internship recruiting",
+    "Here's my X analytics CSV, what worked this week?",
+    "Does X penalize links in the main post?",
+    "Should I pay for X Premium?",
+    "Which peer posts beat their own normal this week, and what did people ask under them?"
+  ],
+  "should_not_trigger": [
+    "Render the STRC gap chart in the public design system",
+    "Write a cold email to a Coinbase engineer",
+    "Fix the failing planning test in the hub",
+    "Compute BitMine's ETH per share from the 8-K"
+  ]
+}

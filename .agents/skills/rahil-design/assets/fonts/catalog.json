@@ -1,0 +1,162 @@
+{
+  "recorded_date": "2026-11-04",
+  "design_owner": "rahil-design",
+  "version": "4.1.0",
+  "decision": "Optional editorial and expressive heading faces from Rahil's four screenshots; retain the existing core font defaults.",
+  "google_fonts_commit": "66285aa2951a3634d74aa447951a8ca7362d3c7d",
+  "license": "SIL Open Font License 1.1",
+  "fonts": [
+    {
+      "family": "Instrument Serif",
+      "token": "font.editorial",
+      "class": "type-editorial",
+      "designers": "Rodrigo Fuenzalida, Jordan Egstad",
+      "upstream": "https://github.com/Instrument/instrument-serif",
+      "screenshot": {
+        "name": "Screenshot 2026-11-04 at 12.33.35 PM.png",
+        "attachment_filename": "1098a562-e88a-4e63-b3a3-f1e4653bd176-61804a9c-9fd9-4fd8-bb5e-dae9d95b546d.png",
+        "sha256": "d56e9c351d7bcb29c4c548abdcee57bbecfa9405681f5c2bea5d4617332e63c5"
+      },
+      "fonts": [
+        {
+          "file": "InstrumentSerif-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+          "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88",
+          "bytes": 70012,
+          "style": "normal",
+          "weight": 400
+        },
+        {
+          "file": "InstrumentSerif-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/instrumentserif/InstrumentSerif-Italic.ttf",
+          "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+          "bytes": 71592,
+          "style": "italic",
+          "weight": 400
+        }
+      ],
+      "license": {
+        "file": "OFL-InstrumentSerif.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/instrumentserif/OFL.txt",
+        "sha256": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521",
+        "bytes": 4405
+      },
+      "metadata": {
+        "file": "instrumentserif-METADATA.pb",
+        "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/instrumentserif/METADATA.pb",
+        "sha256": "9a650bee57af3478f9294c8765292dcea36322082b987b857e29a2ea64861f6a",
+        "bytes": 1287
+      }
+    },
+    {
+      "family": "Gloock",
+      "token": "font.editorial-strong",
+      "class": "type-editorial-strong",
+      "designers": "Duarte Pinto",
+      "upstream": "https://github.com/duartp/gloock",
+      "screenshot": {
+        "name": "Screenshot 2026-11-04 at 12.33.50 PM.png",
+        "attachment_filename": "1098a562-e88a-4e63-b3a3-f1e4653bd176-bfe36576-44b2-488b-8f14-444c7319f41b.png",
+        "sha256": "458b1b2f5891fe1f2ae4a6d339d1e436962861f57a05edbd3514cdcc263ff26d"
+      },
+      "fonts": [
+        {
+          "file": "Gloock-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/gloock/Gloock-Regular.ttf",
+          "sha256": "c3a67e0212f7da01764796ae721cb9bab3e122d142354f97cf9c63fb763e6d77",
+          "bytes": 98096,
+          "style": "normal",
+          "weight": 400
+        }
+      ],
+      "license": {
+        "file": "OFL-Gloock.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/gloock/OFL.txt",
+        "sha256": "321e28d45a430e017d9d1d6a47ef1fd261aad354723b014cf1933a765036c311",
+        "bytes": 4381
+      },
+      "metadata": {
+        "file": "gloock-METADATA.pb",
+        "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/gloock/METADATA.pb",
+        "sha256": "b84bb5830fd889ffa07e1ea854b5518c6dbaeace94e844f89e4095b325d314b2",
+        "bytes": 825
+      }
+    },
+    {
+      "family": "Climate Crisis",
+      "token": "font.expressive",
+      "class": "type-expressive",
+      "designers": "Daniel Coull, Eino Korkala",
+      "upstream": "https://github.com/dancoull/ClimateCrisis",
+      "screenshot": {
+        "name": "Screenshot 2026-11-04 at 12.33.54 PM.png",
+        "attachment_filename": "1098a562-e88a-4e63-b3a3-f1e4653bd176-805a47aa-16cc-47a3-96eb-039ea9becb98.png",
+        "sha256": "fb2e1fd086bf736a2bc4fe24eec828df03ba0303087676182b007fdb47863c9d"
+      },
+      "fonts": [
+        {
+          "file": "ClimateCrisis[YEAR].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/climatecrisis/ClimateCrisis%5BYEAR%5D.ttf",
+          "sha256": "4b25279f80e420f9f09dbba13eb14d0beabfa013d17f74bad19cc9fdf4d55523",
+          "bytes": 3601356,
+          "style": "normal",
+          "weight": 400
+        }
+      ],
+      "license": {
+        "file": "OFL-ClimateCrisis.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/climatecrisis/OFL.txt",
+        "sha256": "ff2b5b1644c4fcdf1d5bea41205b694e0d865f3170301e4143a8b6f43ac72ebe",
+        "bytes": 4397
+      },
+      "metadata": {
+        "file": "climatecrisis-METADATA.pb",
+        "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/climatecrisis/METADATA.pb",
+        "sha256": "6631dc3ca3d49c37c442a4bb224bb9fc2b0692bbbee006c16088fafe4a76137f",
+        "bytes": 1099
+      },
+      "axes": {
+        "YEAR": {
+          "min": 1979,
+          "max": 2050,
+          "default": 1979,
+          "reference": 1979
+        }
+      }
+    },
+    {
+      "family": "Dela Gothic One",
+      "token": "font.poster",
+      "class": "type-poster",
+      "designers": "artakana",
+      "upstream": "https://github.com/syakuzen/DelaGothic",
+      "screenshot": {
+        "name": "Screenshot 2026-11-04 at 12.33.58 PM.png",
+        "attachment_filename": "1098a562-e88a-4e63-b3a3-f1e4653bd176-786c742d-7f83-4d62-b29c-59cc8853668f.png",
+        "sha256": "8f4e06ec0b57de5fb1af4b589d8de8c1cb16e4db477327e3c79096300c8d517b"
+      },
+      "fonts": [
+        {
+          "file": "DelaGothicOne-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/delagothicone/DelaGothicOne-Regular.ttf",
+          "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2",
+          "bytes": 2508848,
+          "style": "normal",
+          "weight": 400
+        }
+      ],
+      "license": {
+        "file": "OFL-DelaGothicOne.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/delagothicone/OFL.txt",
+        "sha256": "c0014792d4f4abc0508c295b277f2b17ae44465c8dc88d12af9cea48279b5fda",
+        "bytes": 4392
+      },
+      "metadata": {
+        "file": "delagothicone-METADATA.pb",
+        "url": "https://raw.githubusercontent.com/google/fonts/66285aa2951a3634d74aa447951a8ca7362d3c7d/ofl/delagothicone/METADATA.pb",
+        "sha256": "d99bf2e9e9e76a8b44e659fbb80be21839902639a6e3bc25e5a5cf302d0c46e7",
+        "bytes": 1019
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+REVIEWING MEDIA (current from Nov 2, 2026; replaces every earlier design instruction)
+Earlier packs told Post Coach to judge cards against "Design 3.3.2": Anton titles, IBM Plex Sans body, 1080x1080 only, a yellow #FFE500 highlight, no SINGLE SOURCE badge. That is the old look. Do not ask for it, and do not call a card wrong because it lacks it. The rahil-4.0.1 renderer is not wrong either.
+
+WHICH LOOK A CARD FOLLOWS
+Each of the six series has its own design system (Rahil's decision, Oct 31, 2026). The package's series decides which one. Cards are not one house style on purpose: the six must be told apart at a glance. The shared rules are in design-rules/series/STANDARD.md, the series' own in design-rules/series/<slug>/PROFILE.md and tokens.json. Where a profile and the standard disagree, the standard wins unless the profile names the exception. Read the profile for the package's series before you review.
+
+| Series | Ground and type |
+| --- | --- |
+| Sat Math | bitcoin orange #F7931A, Jost, black band at the bottom holds the per-share number, dot-grid discs |
+| Wei Math | ledger green #0E3B2C, Zilla Slab, cream text, vinculum and ledger table |
+| Receipts | newsprint #EFE9DC, Newsreader, a black level drawn to scale |
+| Requested | bottle green #0E5A43 serif on heather #DCDBD7, plush robot crest, printed split verdict (Source Serif 4 + Instrument Sans) |
+| Held Out | near-black #111214, Martian Mono, struck-through (diff) number |
+| One Lever | Klein blue #002FA7, Sofia Sans Extra Condensed, red zip #E5251B |
+
+If a card matches none of these, say so in the notes and name what it is. Do not fall back to Design 3.3.2.
+
+SIZE
+1080x1350 portrait is the primary design size. 1080x1080 square is allowed, and it is what T3 packages ship (the ...-square.png file). Never ask for a resize to 1024, 1080x1080 or portrait. Check only that the image is one of those two sizes.
+
+WHAT EACH CHECK COVERS
+- media: the card follows its series profile. Masthead: mark, series name and No. N on the left, @Bhavanzim on the right. Reads in three stops: headline, one hero number, a meaning line in words (never "of it"). At most about 20 words on the card, not counting the receipt. No text under 30 px at 1080 wide. The receipt is 2 lines at most and starts with a stamp word: CHECKED, SINGLE SOURCE, MODEL (arithmetic or simulated results, never CHECKED) or ILLUSTRATION (toy numbers). An unboxed stamp word in the receipt is correct; do not ask for a badge or for it to be removed. No clipped text, no empty band over 15% of the card. Judge the 360 px phone-feed size, not only the full image.
+- text_media_match: every number, date, unit and direction (up or down) in the main post agrees with the card, and the alt text describes what the card shows: headline, the hero with what it measures, the meaning line and the source. Alt text is at most 1,000 characters.
+- facts and freshness: unchanged. Re-check the numbers and dates against the sources named in the package.
+- platform: each post and reply is at most 280 characters by X's count (the minus sign and arrow count as 2); outside links only in replies; the alt text is set.
+
+HOW TO WRITE A CHANGE REQUEST
+Name the rule it comes from (for example "STANDARD.md, Words and type: no text under 30 px" or "sat-math PROFILE.md section 3"). Ask only for what the series profile requires. Never ask for a font, colour, badge, size or layout the profile does not give. If you are unsure whether the profile allows something, say you are unsure; do not request a change.
+
+WHAT YOUR PASS MEANS
+A Post Coach pass is a model review of the exact package and images. It is not Rahil's design approval and it does not clear a design review hold. Only Rahil passes a design review (his review record on the exact image). All the safety rules below stay: no posting without a passing package, exact text and image hashes, no clearing evidence gaps yourself, a receipt for every review.

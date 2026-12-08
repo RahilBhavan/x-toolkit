@@ -1,0 +1,56 @@
+{
+ "schema": "showcase/1",
+ "series": "asset",
+ "episode_id": "transfer-vs-redeem",
+ "is_fixture": true,
+ "number": 3,
+ "point": "sequence",
+ "headline": "Two clocks: the token moves in one block, the cash waits on a wire.",
+ "dek": "",
+ "caveat": "Illustrative timings; no specific fund.",
+ "source": {
+  "label": "Sample fixture, not a real source",
+  "date": "2026-11-12"
+ },
+ "evidence": [
+  {
+   "id": "clock",
+   "kind": "timeline",
+   "unit": "h",
+   "lanes": [
+    "Transfer",
+    "Redeem"
+   ],
+   "events": [
+    {
+     "lane": "Transfer",
+     "at": 0,
+     "label": "Settles in one block"
+    },
+    {
+     "lane": "Redeem",
+     "at": 6,
+     "label": "NAV struck · 6h"
+    },
+    {
+     "lane": "Redeem",
+     "at": 24,
+     "until": 48,
+     "label": "Wire lands",
+     "emphasis": true
+    }
+   ]
+  }
+ ],
+ "hero": [
+  {
+   "value": "0h",
+   "label": "to move the token"
+  },
+  {
+   "value": "48h",
+   "label": "to get dollars back"
+  }
+ ],
+ "post": "Tokenized funds sell instant settlement. That's true for moving the token. It's not true for getting dollars out. I timed both paths from one redemption request."
+}
